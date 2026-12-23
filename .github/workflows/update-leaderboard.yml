@@ -1,0 +1,48 @@
+name: Update SGEAI Leaderboard
+
+on:
+  schedule:
+    # Check every 4 hours (offset at minute 17 to avoid top-of-hour queue spikes)
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-sgeai-leaderboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live leaderboard and regenerate tracker
+        run: python3 scripts/update_leaderboard.py
+
+      - name: Run verification tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Commit and push updates if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/ docs/ README.md
+          if git diff --cached --quiet; then
+            echo "No leaderboard changes detected."
+            exit 0
+          fi
+
+          UPDATED_DATE=$(python3 -c "import json; print(json.load(open('data/latest.json'))['updated_date'])")
+          TEAM_COUNT=$(python3 -c "import json; print(json.load(open('data/latest.json'))['ranked_team_count'])")
+          git commit -m "chore(leaderboard): update snapshot ${UPDATED_DATE} (${TEAM_COUNT} teams)"
+          git push
