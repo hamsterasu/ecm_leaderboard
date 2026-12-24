@@ -52,31 +52,12 @@ def _render_delta_md(delta: dict[str, Any] | None) -> str:
     return ""
 
 
-def _render_history_cell_html(slot: dict[str, Any]) -> str:
-    status = slot.get("status")
-    if status == "placeholder":
-        return '<div class="hist-placeholder"><strong>—</strong></div>'
-    if status == "unranked":
-        delta_html = _render_delta_html(slot.get("delta"))
-        return (
-            f'<div class="hist-top"><span class="hist-unranked-pill">Unranked</span>{delta_html}</div>'
-            '<div class="hist-meta">'
-            "<span>Submitted on: None</span>"
-            f'<span>Updated on: <b>{_esc(slot.get("updated_short"))}</b></span>'
-            "</div>"
-        )
-
-    delta_html = _render_delta_html(slot.get("delta"))
-    score_disp = slot.get("score_display")
-    score_line = f'<span>Score: <b>{_esc(score_disp)}</b></span>' if score_disp else ""
-    return (
-        f'<div class="hist-top"><span class="hist-rank">#{_esc(slot.get("rank"))}</span>{delta_html}</div>'
-        '<div class="hist-meta">'
-        f"{score_line}"
-        f'<span>Submitted on: <b>{_esc(slot.get("submission_display") or "—")}</b></span>'
-        f'<span>Updated on: <b>{_esc(slot.get("updated_short"))}</b></span>'
-        "</div>"
-    )
+def _render_submission_cell_html(slot: dict[str, Any]) -> str:
+    if slot.get("status") != "submitted":
+        return '<span class="sub-empty">—</span>'
+    cls = "sub-date sub-latest" if slot.get("is_latest") else "sub-date"
+    disp = _esc(slot.get("submission_display") or "—")
+    return f'<span class="{cls}">{disp}</span>'
 
 
 def _render_subtask_cell_html(sub: dict[str, Any]) -> str:
@@ -125,19 +106,16 @@ def _render_team_row_html(row: dict[str, Any], subtask_count: int) -> str:
 
     id_badge = f'<span class="team-id-sub">{_esc(tid)}</span>' if tname else ""
     new_sub_badge = (
-        '<span class="sub-new-badge" title="New submission since previous state">New sub</span>'
+        '<span class="sub-new-badge" title="New submission in latest update">New sub</span>'
         if row.get("submission_changed") and delta.get("status") != "new"
         else ""
     )
 
-    sub_disp = _esc(row.get("submission_display") or "—")
-    upd_short = _esc(row.get("updated_short") or "")
-
-    # 5 Rank history cells
-    hist_tds: list[str] = []
-    for idx, slot in enumerate(row.get("history_slots", [])):
+    # 5 Submission date cells
+    sub_date_tds: list[str] = []
+    for idx, slot in enumerate(row.get("submission_slots", [])):
         alt_cls = " alt" if idx % 2 == 1 else ""
-        hist_tds.append(f'<td class="lb-hist{alt_cls}">{_render_history_cell_html(slot)}</td>')
+        sub_date_tds.append(f'<td class="lb-subdate{alt_cls}">{_render_submission_cell_html(slot)}</td>')
 
     # Score & completion time
     score_disp = _esc(row.get("score_display") or "–")
@@ -169,10 +147,6 @@ def _render_team_row_html(row: dict[str, Any], subtask_count: int) -> str:
         f'data-sub-changed="{"1" if row.get("submission_changed") else "0"}">'
         '<th scope="row" class="lb-rank-col">'
         f'<div class="lb-rank-line">{rank_html}{delta_html}</div>'
-        '<div class="lb-dates">'
-        f"<span>Submitted on: <b>{sub_disp}</b></span>"
-        f"<span>Updated on: <b>{upd_short}</b></span>"
-        "</div>"
         "</th>"
         '<td class="lb-team">'
         '<div class="lb-who">'
@@ -180,7 +154,7 @@ def _render_team_row_html(row: dict[str, Any], subtask_count: int) -> str:
         f"{id_badge}"
         "</div>"
         "</td>"
-        f'{"".join(hist_tds)}'
+        f'{"".join(sub_date_tds)}'
         f'<td class="lb-score"><b>{score_disp}</b><span>{_esc(pts_str)}</span></td>'
         f'<td class="lb-time"><b{time_cls}>{time_disp}</b><span>{eps_disp}</span></td>'
         f'{"".join(sub_tds)}'
@@ -189,30 +163,32 @@ def _render_team_row_html(row: dict[str, Any], subtask_count: int) -> str:
 
 
 def render_html(vm: dict[str, Any]) -> str:
-    """Render the complete standalone docs/index.html page."""
+    """Render the complete standalone docs/index.html page with interactive bump chart + table."""
     subtask_headers = vm.get("subtask_headers") or []
-    history_columns = vm.get("history_columns") or []
+    submission_columns = vm.get("submission_columns") or []
     teams = vm.get("teams") or []
     dropped_teams = vm.get("dropped_teams") or []
     stats = vm.get("stats") or {}
     source_url = vm.get("source_url") or "https://nrp.gov.sg/SGEAIchallenge/leaderboard/"
-    total_cols = 2 + len(history_columns) + 2 + len(subtask_headers)
+    prev_upd = vm.get("previous_updated_short")
+    vs_label = f"vs {prev_upd}" if prev_upd else "initial snapshot"
+    total_cols = 2 + len(submission_columns) + 2 + len(subtask_headers)
 
     # Colgroup
     cols = ['<col class="c-rank">', '<col class="c-team">']
-    cols.extend('<col class="c-hist">' for _ in history_columns)
+    cols.extend('<col class="c-subdate">' for _ in submission_columns)
     cols.extend(['<col class="c-score">', '<col class="c-time">'])
     for sh in subtask_headers:
         has_ms = sh.get("number") in (1, 4, 5)
         cols.append(f'<col class="{"c-s-ms" if has_ms else "c-s"}">')
 
-    # Table headers (no dates or "(Placeholder)" in headings)
-    hist_ths: list[str] = []
-    for idx, col in enumerate(history_columns):
+    # Submission column headers
+    subdate_ths: list[str] = []
+    for idx, col in enumerate(submission_columns):
         alt = " alt" if idx % 2 == 1 else ""
-        hist_ths.append(
-            f'<th scope="col" class="lb-hist-h{alt}">'
-            f'<span class="lb-hist-name">Rank History {col["slot"]}</span>'
+        subdate_ths.append(
+            f'<th scope="col" class="lb-subdate-h{alt}">'
+            f'<span class="lb-hist-name">Submission {col["slot"]}</span>'
             "</th>"
         )
 
@@ -263,7 +239,7 @@ def render_html(vm: dict[str, Any]) -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Live Leaderboard Tracker | Singapore Embodied AI Challenge</title>
-  <meta name="description" content="Automated live tracking of the NRP Singapore Embodied AI Challenge for Manufacturing simulation leaderboard with 5-slot rank history and movement indicators.">
+  <meta name="description" content="Automated live tracking of the NRP Singapore Embodied AI Challenge for Manufacturing simulation leaderboard with rank progression bump chart and 5-submission date history.">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
@@ -274,11 +250,13 @@ def render_html(vm: dict[str, Any]) -> str:
           <p class="hero-eyebrow">Singapore Embodied AI Challenge for Manufacturing · RoboSG! 2027</p>
           <h1>Simulation Leaderboard Live Tracker</h1>
           <p class="hero-lead">
-            Automated mirror of the official NRP simulation leaderboard with 5 rank history columns (aligned to the 5-submission limit), submission &amp; update timestamps, unranked provisions, and rank movement arrows.
+            Automated mirror of the official NRP simulation leaderboard with a continuous rank progression chart (circles mark new submissions), 5 submission-date columns, and full subtask breakdowns.
           </p>
         </div>
         <div class="hero-links">
           <a class="btn btn-primary" href="{_esc(source_url)}" target="_blank" rel="noopener noreferrer">Official Leaderboard ↗</a>
+          <a class="btn btn-outline" href="./assets/rank-progression-top20.svg" target="_blank" rel="noopener noreferrer">Top 20 SVG</a>
+          <a class="btn btn-outline" href="./assets/rank-progression-all.svg" target="_blank" rel="noopener noreferrer">All Teams SVG</a>
           <a class="btn btn-outline" href="./data/latest.json" target="_blank" rel="noopener noreferrer">JSON Data</a>
         </div>
       </div>
@@ -295,12 +273,12 @@ def render_html(vm: dict[str, Any]) -> str:
       <div class="stat-card">
         <span class="stat-label">Ranked Teams</span>
         <span class="stat-value">{vm.get("ranked_team_count", 0)}</span>
-        <span class="stat-sub">{vm.get("snapshot_count", 0)} snapshots tracked</span>
+        <span class="stat-sub">{vm.get("snapshot_count", 0)} updates tracked</span>
       </div>
       <div class="stat-card stat-up">
         <span class="stat-label">Improved / New</span>
         <span class="stat-value">{stats.get("improved", 0)} / {stats.get("newly_ranked", 0)}</span>
-        <span class="stat-sub">vs previous state</span>
+        <span class="stat-sub">{_esc(vs_label)}</span>
       </div>
       <div class="stat-card stat-down">
         <span class="stat-label">Dropped Rank</span>
@@ -308,10 +286,32 @@ def render_html(vm: dict[str, Any]) -> str:
         <span class="stat-sub">{stats.get("unchanged", 0)} unchanged</span>
       </div>
       <div class="stat-card">
-        <span class="stat-label">Updated Policies</span>
+        <span class="stat-label">New Submissions</span>
         <span class="stat-value">{stats.get("new_submissions", 0)}</span>
         <span class="stat-sub">existing teams re-submitted</span>
       </div>
+    </section>
+
+    <section class="chart-panel" aria-label="Rank progression bump chart">
+      <div class="chart-toolbar">
+        <div>
+          <h2>Rank Progression</h2>
+          <p class="chart-sub">Hover or click any team&rsquo;s line to highlight its trajectory. Circles mark new policy submissions.</p>
+        </div>
+        <div class="chart-controls">
+          <div class="mode-group chart-range-group" role="group" aria-label="Visible rank range">
+            <button type="button" class="range-pill" data-rows="10">Top 10</button>
+            <button type="button" class="range-pill active" data-rows="20">Top 20</button>
+            <button type="button" class="range-pill" data-rows="30">Top 30</button>
+            <button type="button" class="range-pill" data-rows="all">All Teams</button>
+          </div>
+          <button type="button" id="chart-clear-pin" class="filter-pill hidden-row">Clear highlight</button>
+        </div>
+      </div>
+      <div id="bump-chart-wrap" class="bump-chart-wrap">
+        <img class="chart-fallback-img" src="./assets/rank-progression-top20.svg" alt="Rank progression bump chart (Top 20)">
+      </div>
+      <div id="chart-tooltip" class="chart-tooltip hidden-row" role="status" aria-live="polite"></div>
     </section>
 
     <div class="lb-meta">
@@ -320,7 +320,7 @@ def render_html(vm: dict[str, Any]) -> str:
           <strong>Scoring:</strong> Final scores are points earned out of 260 across 20 episodes (13 points per episode across 6 subtasks). Ties are broken by average completion time (fastest first). All times are in Singapore Time (SGT, UTC+8).
         </p>
         <p>
-          <strong>Rank History (5 columns):</strong> Each column records a team&rsquo;s previous distinct rank or submission state (or <code>Unranked</code> if no policy was ranked yet), along with its rank-change arrow, submission date, and leaderboard update date.
+          <strong>Submissions (5 columns):</strong> Tracks each team&rsquo;s observed submission dates chronologically (up to the 5-submission limit). Rank arrows show change relative to the immediately preceding leaderboard update ({_esc(vs_label)}).
         </p>
       </div>
       <div class="lb-legend">
@@ -347,10 +347,6 @@ def render_html(vm: dict[str, Any]) -> str:
         <button type="button" class="filter-pill" data-filter="new-sub">Re-submitted</button>
       </div>
       <div class="toolbar-right">
-        <div class="mode-group" role="group" aria-label="Rank history display mode">
-          <button type="button" class="mode-pill active" data-mode="updates">All Rank Changes</button>
-          <button type="button" class="mode-pill" data-mode="submissions">Policy Submissions Only</button>
-        </div>
         <span id="row-count" class="row-count">Showing {len(teams)} of {len(teams)} teams</span>
       </div>
     </div>
@@ -362,7 +358,7 @@ def render_html(vm: dict[str, Any]) -> str:
           <tr>
             <th scope="col" class="lb-rank-h">Latest Rank</th>
             <th scope="col" class="lb-team-h">Team</th>
-            {"".join(hist_ths)}
+            {"".join(subdate_ths)}
             <th scope="col" class="lb-score-h">Final score</th>
             <th scope="col" class="lb-time-h">Completion time</th>
             {"".join(sub_ths)}
@@ -386,7 +382,7 @@ def render_html(vm: dict[str, Any]) -> str:
     <div class="container">
       Automatically updated via GitHub Actions from
       <a href="{_esc(source_url)}" target="_blank" rel="noopener noreferrer">{_esc(source_url)}</a>.
-      Scroll sideways on the table to view all 5 rank history columns and all 6 subtask milestone breakdowns.
+      Scroll sideways on the table to view all 5 submission date columns and all 6 subtask milestone breakdowns.
     </div>
   </footer>
 
@@ -396,26 +392,13 @@ def render_html(vm: dict[str, Any]) -> str:
 """
 
 
-def _format_history_cell_md(slot: dict[str, Any]) -> str:
-    status = slot.get("status")
-    if status == "placeholder":
+def _format_submission_cell_md(slot: dict[str, Any]) -> str:
+    if slot.get("status") != "submitted":
         return "—"
-    if status == "unranked":
-        delta_md = _render_delta_md(slot.get("delta"))
-        return (
-            f"`Unranked`{delta_md}"
-            f"<br><sub>Submitted on: None<br>Updated on: {slot.get('updated_short')}</sub>"
-        )
-
-    delta_md = _render_delta_md(slot.get("delta"))
-    sub_disp = slot.get("submission_display") or "—"
-    upd_short = slot.get("updated_short") or "—"
-    score_disp = slot.get("score_display")
-    score_line = f"Score: {score_disp}<br>" if score_disp else ""
-    return (
-        f"**#{slot.get('rank')}**{delta_md}"
-        f"<br><sub>{score_line}Submitted on: {sub_disp}<br>Updated on: {upd_short}</sub>"
-    )
+    disp = slot.get("submission_display") or "—"
+    if slot.get("is_latest"):
+        return f"<sub>**{disp}**</sub>"
+    return f"<sub>{disp}</sub>"
 
 
 def _format_subtask_md(sub: dict[str, Any]) -> str:
@@ -428,15 +411,17 @@ def _format_subtask_md(sub: dict[str, Any]) -> str:
 
 
 def render_readme(vm: dict[str, Any]) -> str:
-    """Render the repository README.md with the full live Markdown leaderboard table."""
+    """Render the repository README.md with the bump chart plot + live leaderboard table."""
     source_url = vm.get("source_url") or "https://nrp.gov.sg/SGEAIchallenge/leaderboard/"
-    history_columns = vm.get("history_columns") or []
+    submission_columns = vm.get("submission_columns") or []
     subtask_headers = vm.get("subtask_headers") or []
     teams = vm.get("teams") or []
     dropped_teams = vm.get("dropped_teams") or []
     stats = vm.get("stats") or {}
+    prev_upd = vm.get("previous_updated_short")
+    vs_text = f" vs `{prev_upd}`" if prev_upd else ""
 
-    hist_headers = [f"Rank History {col['slot']}" for col in history_columns]
+    subdate_headers = [f"Submission {col['slot']}" for col in submission_columns]
     sub_headers = [
         f"S{sh['number']}: {sh['name']}<br><sub>({sh.get('points_label', '')})</sub>"
         for sh in subtask_headers
@@ -445,12 +430,12 @@ def render_readme(vm: dict[str, Any]) -> str:
     header_cells = [
         "Latest Rank",
         "Team",
-        *hist_headers,
+        *subdate_headers,
         "Final Score",
         "Completion Time",
         *sub_headers,
     ]
-    align_cells = [":---", ":---"] + [":---"] * len(hist_headers) + [":---:", ":---:"] + [":---:"] * len(sub_headers)
+    align_cells = [":---", ":---"] + [":---"] * len(subdate_headers) + [":---:", ":---:"] + [":---:"] * len(sub_headers)
 
     lines = [
         "# Singapore Embodied AI Challenge — Live Leaderboard Tracker",
@@ -463,17 +448,29 @@ def render_readme(vm: dict[str, Any]) -> str:
         f"(![▲](assets/arrow-up.svg) **{stats.get('improved', 0)}** improved · "
         f"![▲](assets/arrow-up.svg) **{stats.get('newly_ranked', 0)}** newly ranked · "
         f"![▼](assets/arrow-down.svg) **{stats.get('declined', 0)}** dropped · "
-        f"**{stats.get('unchanged', 0)}** unchanged)",
+        f"**{stats.get('unchanged', 0)}** unchanged{vs_text})",
         f"- **Snapshots Recorded:** `{vm.get('snapshot_count', 0)}`",
+        "",
+        "## Rank Progression",
+        "",
+        "Continuous lines track each team's rank across leaderboard updates. Circles on a line mark new policy submissions.",
+        "",
+        "![Rank Progression (Top 20)](assets/rank-progression-top20.svg)",
+        "",
+        "<details>",
+        f"<summary>View Full All-Teams Rank Progression Plot ({vm.get('ranked_team_count', 0)} teams)</summary>",
+        "",
+        "![Rank Progression (All Teams)](assets/rank-progression-all.svg)",
+        "",
+        "</details>",
         "",
         "## Legend",
         "",
-        "- (![▲](assets/arrow-up.svg) **N**) — Improved by N ranks compared to the previous recorded rank",
-        "- (![▲](assets/arrow-up.svg) **New**) — Newly ranked (was `Unranked` previously)",
-        "- (![▼](assets/arrow-down.svg) **N**) — Dropped by N ranks compared to the previous recorded rank",
-        "- (`–`) — Rank unchanged from the previous recorded rank",
-        "- `Unranked` — Team had not submitted a policy or was unranked on that update",
-        "- `—` — Empty history slot (5 history columns total, aligned to the 5-submission limit)",
+        "- (![▲](assets/arrow-up.svg) **N**) — Improved by N ranks relative to the last leaderboard update",
+        "- (![▲](assets/arrow-up.svg) **New**) — Newly ranked (was unranked in the last leaderboard update)",
+        "- (![▼](assets/arrow-down.svg) **N**) — Dropped by N ranks relative to the last leaderboard update",
+        "- (`–`) — Rank unchanged relative to the last leaderboard update",
+        "- `Submission 1–5` — Chronological policy submission dates (bold indicates the team's latest submission; `—` indicates unused submission slots)",
         "",
         "## Live Leaderboard",
         "",
@@ -484,16 +481,13 @@ def render_readme(vm: dict[str, Any]) -> str:
     def build_md_row(row: dict[str, Any]) -> str:
         rank_val = row.get("rank")
         delta_md = _render_delta_md(row.get("delta"))
-        sub_disp = row.get("submission_display") or "—"
-        upd_short = row.get("updated_short") or "—"
-        rank_top = f"**#{rank_val}**{delta_md}" if rank_val is not None else f"`Unranked`{delta_md}"
-        rank_cell = f"{rank_top}<br><sub>Submitted on: {sub_disp}<br>Updated on: {upd_short}</sub>"
+        rank_cell = f"**#{rank_val}**{delta_md}" if rank_val is not None else f"`Unranked`{delta_md}"
 
         tid = row["team_id"]
         tname = row.get("team_name")
         team_cell = f"**{tname}** (`{tid}`)" if tname else f"**{tid}**"
 
-        hist_cells = [_format_history_cell_md(s) for s in row.get("history_slots", [])]
+        subdate_cells = [_format_submission_cell_md(s) for s in row.get("submission_slots", [])]
 
         score_disp = row.get("score_display") or "–"
         pts = row.get("points")
@@ -510,7 +504,7 @@ def render_readme(vm: dict[str, Any]) -> str:
         else:
             sub_cells = ["–"] * len(subtask_headers)
 
-        cells = [rank_cell, team_cell, *hist_cells, score_cell, time_cell, *sub_cells]
+        cells = [rank_cell, team_cell, *subdate_cells, score_cell, time_cell, *sub_cells]
         return "| " + " | ".join(c.replace("|", "\\|") for c in cells) + " |"
 
     for row in teams:

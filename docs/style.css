@@ -189,6 +189,133 @@ body {
   color: var(--muted);
 }
 
+/* Bump chart panel */
+.chart-panel {
+  margin-bottom: 22px;
+  padding: 18px 20px 20px;
+  background: #0b1426;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  color: #f8fafc;
+  box-shadow: 0 10px 28px rgba(11, 20, 38, 0.16);
+}
+
+.chart-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 20px;
+  margin-bottom: 12px;
+}
+
+.chart-toolbar h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.chart-sub {
+  margin: 3px 0 0;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.chart-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.chart-range-group {
+  background: #111d35;
+  border-color: #334155;
+}
+
+.range-pill {
+  padding: 5px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.range-pill:hover {
+  color: #fff;
+}
+
+.range-pill.active {
+  background: var(--red-brand);
+  color: #fff;
+}
+
+.bump-chart-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.bc-svg,
+.chart-fallback-img {
+  display: block;
+  width: 100%;
+  min-width: 860px;
+  height: auto;
+}
+
+.bc-team {
+  cursor: pointer;
+  transition: opacity 0.14s ease;
+}
+
+.bc-team.is-dim {
+  opacity: 0.14;
+}
+
+.bc-team.is-active .bc-line {
+  stroke-width: 6;
+}
+
+.chart-tooltip {
+  position: fixed;
+  z-index: 999;
+  max-width: 340px;
+  padding: 10px 13px;
+  background: rgba(15, 23, 42, 0.96);
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+  font-size: 0.76rem;
+  line-height: 1.45;
+  pointer-events: none;
+}
+
+.tt-title {
+  font-size: 0.86rem;
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.tt-meta {
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+
+.tt-list > div {
+  padding: 2px 0;
+  border-top: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.tt-sub-dot {
+  color: #fb7185;
+  font-weight: 700;
+}
+
 /* Meta & legend */
 .lb-meta {
   display: flex;
@@ -357,15 +484,15 @@ body {
 
 .lb-matrix {
   width: 100%;
-  min-width: 2140px;
+  min-width: 1960px;
   border-collapse: collapse;
   table-layout: fixed;
   font-variant-numeric: tabular-nums;
 }
 
-.lb-matrix .c-rank { width: 176px; }
+.lb-matrix .c-rank { width: 132px; }
 .lb-matrix .c-team { width: 152px; }
-.lb-matrix .c-hist { width: 174px; }
+.lb-matrix .c-subdate { width: 138px; }
 .lb-matrix .c-score { width: 112px; }
 .lb-matrix .c-time { width: 120px; }
 .lb-matrix .c-s { width: 92px; }
@@ -393,13 +520,13 @@ body {
   padding-left: 14px;
 }
 
-.lb-matrix thead th.lb-hist-h {
+.lb-matrix thead th.lb-subdate-h {
   background: var(--hist-hdr);
   border-left: 1px solid rgba(255, 255, 255, 0.22);
   vertical-align: bottom;
 }
 
-.lb-matrix thead th.lb-hist-h.alt {
+.lb-matrix thead th.lb-subdate-h.alt {
   background: var(--hist-hdr-alt);
 }
 
@@ -470,7 +597,7 @@ body {
 .lb-team-h,
 .lb-team {
   position: sticky;
-  left: 176px;
+  left: 132px;
   z-index: 3;
   box-shadow: 2px 0 6px rgba(0, 0, 0, 0.06);
 }
@@ -513,7 +640,7 @@ body {
   background-color: #fdeef0;
 }
 
-.lb-matrix tbody tr:hover > td.lb-hist.alt {
+.lb-matrix tbody tr:hover > td.lb-subdate.alt {
   background-color: #eef3f6;
 }
 
@@ -594,45 +721,31 @@ body {
   vertical-align: middle;
 }
 
-/* Rank history cells */
-.lb-hist {
-  padding: 13px 10px;
+/* Submission date cells */
+.lb-subdate {
+  padding: 14px 10px;
   border-left: 1px solid var(--line);
   font-size: 0.74rem;
-  line-height: 1.3;
+  line-height: 1.35;
+  color: var(--muted);
 }
 
-.lb-hist.alt {
+.lb-subdate.alt {
   background: var(--hist-tint);
 }
 
-.hist-top {
-  display: flex;
-  flex-wrap: nowrap;
-  align-items: center;
-  gap: 5px;
-  white-space: nowrap;
-  margin-bottom: 5px;
-}
-
-.hist-rank {
-  font-size: 0.98rem;
-  font-weight: 800;
-  color: var(--ink);
-  line-height: 1;
-}
-
-.hist-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
+.sub-date {
+  display: inline-block;
   color: var(--muted);
-  font-size: 0.67rem;
-  line-height: 1.28;
 }
 
-.hist-meta b {
+.sub-date.sub-latest {
   color: var(--ink);
+  font-weight: 700;
+}
+
+.sub-empty {
+  color: #cbd5e1;
   font-weight: 600;
 }
 
@@ -870,13 +983,13 @@ b.lv-zero { color: #7d8480; font-weight: 400; }
     padding: 0 14px;
   }
   .lb-matrix .c-rank {
-    width: 158px;
+    width: 122px;
   }
   .lb-matrix .c-team {
     width: 130px;
   }
   .lb-team-h,
   .lb-team {
-    left: 158px;
+    left: 122px;
   }
 }

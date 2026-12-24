@@ -1,0 +1,642 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1527" viewBox="0 0 1040 1527" role="img" aria-label="Rank Progression (All Teams)">
+<defs>
+  <clipPath id="plot-clip">    <rect x="200.0" y="156.0" width="600.0" height="1345.0"/>  </clipPath>
+</defs>
+<rect x="0" y="0" width="1040" height="1527" rx="14" fill="#0b1426"/>
+<text x="34" y="48" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6">SGEAI Challenge</text>
+<text x="34" y="82" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.4">Rank Progression (All Teams)</text>
+<text x="34" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">All 58 ranked teams · Continuous lines track rank per update · Circles mark new submissions</text>
+<rect x="792" y="22" width="214" height="34" rx="17" fill="#111d35" stroke="#64748b" stroke-width="1.5"/>
+<text x="899.0" y="44" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">14 Dec – 25 Dec 2026</text>
+<rect x="848.4" y="73" width="16" height="5" rx="2.5" fill="#38bdf8"/>
+<text x="869.4" y="79" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Contenders (11–20)</text>
+<rect x="705.6" y="73" width="16" height="5" rx="2.5" fill="#f59e0b"/>
+<text x="726.6" y="79" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Standby (7–10)</text>
+<rect x="555.6" y="73" width="16" height="5" rx="2.5" fill="#f43f5e"/>
+<text x="576.6" y="79" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Finalists (1–6)</text>
+<circle cx="885.2" cy="99" r="5.5" fill="#f43f5e" stroke="#ffffff" stroke-width="2"/>
+<text x="898.2" y="103" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">New Submission</text>
+<rect x="756.0" y="97" width="16" height="5" rx="2.5" fill="#818cf8"/>
+<text x="777.0" y="103" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Field (21+)</text>
+<line x1="34" y1="124" x2="1006" y2="124" stroke="#1e293b" stroke-width="1"/>
+<text x="218.0" y="152" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="middle">14 Dec</text>
+<line x1="218.0" y1="162" x2="218.0" y2="1497" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="500.0" y="152" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="middle">24 Dec</text>
+<line x1="500.0" y1="162" x2="500.0" y2="1497" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="782.0" y="152" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="middle">25 Dec</text>
+<line x1="782.0" y1="162" x2="782.0" y2="1497" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="218" y1="174.0" x2="782" y2="174.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="197.0" x2="782" y2="197.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="220.0" x2="782" y2="220.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="243.0" x2="782" y2="243.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="266.0" x2="782" y2="266.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="289.0" x2="782" y2="289.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="312.0" x2="782" y2="312.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="335.0" x2="782" y2="335.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="358.0" x2="782" y2="358.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="381.0" x2="782" y2="381.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="404.0" x2="782" y2="404.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="427.0" x2="782" y2="427.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="450.0" x2="782" y2="450.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="473.0" x2="782" y2="473.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="496.0" x2="782" y2="496.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="519.0" x2="782" y2="519.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="542.0" x2="782" y2="542.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="565.0" x2="782" y2="565.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="588.0" x2="782" y2="588.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="611.0" x2="782" y2="611.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="634.0" x2="782" y2="634.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="657.0" x2="782" y2="657.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="680.0" x2="782" y2="680.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="703.0" x2="782" y2="703.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="726.0" x2="782" y2="726.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="749.0" x2="782" y2="749.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="772.0" x2="782" y2="772.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="795.0" x2="782" y2="795.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="818.0" x2="782" y2="818.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="841.0" x2="782" y2="841.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="864.0" x2="782" y2="864.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="887.0" x2="782" y2="887.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="910.0" x2="782" y2="910.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="933.0" x2="782" y2="933.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="956.0" x2="782" y2="956.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="979.0" x2="782" y2="979.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1002.0" x2="782" y2="1002.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1025.0" x2="782" y2="1025.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1048.0" x2="782" y2="1048.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1071.0" x2="782" y2="1071.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1094.0" x2="782" y2="1094.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1117.0" x2="782" y2="1117.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1140.0" x2="782" y2="1140.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1163.0" x2="782" y2="1163.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1186.0" x2="782" y2="1186.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1209.0" x2="782" y2="1209.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1232.0" x2="782" y2="1232.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1255.0" x2="782" y2="1255.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1278.0" x2="782" y2="1278.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1301.0" x2="782" y2="1301.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1324.0" x2="782" y2="1324.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1347.0" x2="782" y2="1347.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1370.0" x2="782" y2="1370.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1393.0" x2="782" y2="1393.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1416.0" x2="782" y2="1416.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1439.0" x2="782" y2="1439.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1462.0" x2="782" y2="1462.0" stroke="#132038" stroke-width="1"/>
+<line x1="218" y1="1485.0" x2="782" y2="1485.0" stroke="#132038" stroke-width="1"/>
+<line x1="34" y1="300.5" x2="1006" y2="300.5" stroke="#f43f5e" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="34" y1="392.5" x2="1006" y2="392.5" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="5 5"/>
+<g clip-path="url(#plot-clip)">
+<path d="M 500.0,1393.0 C 641.0,1393.0 641.0,1485.0 782.0,1485.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,1393.0 C 641.0,1393.0 641.0,1485.0 782.0,1485.0" fill="none" stroke="#6366f1" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-327 — Latest: #58 (0.00%)</title></path>
+<path d="M 218.0,749.0 C 359.0,749.0 359.0,1370.0 500.0,1370.0 M 500.0,1370.0 C 641.0,1370.0 641.0,1462.0 782.0,1462.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,749.0 C 359.0,749.0 359.0,1370.0 500.0,1370.0 M 500.0,1370.0 C 641.0,1370.0 641.0,1462.0 782.0,1462.0" fill="none" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>VeenaTech (ECM-047) — Latest: #57 (0.77%)</title></path>
+<path d="M 500.0,1347.0 C 641.0,1347.0 641.0,1439.0 782.0,1439.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,1347.0 C 641.0,1347.0 641.0,1439.0 782.0,1439.0" fill="none" stroke="#818cf8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-136 — Latest: #56 (3.46%)</title></path>
+<path d="M 500.0,1324.0 C 641.0,1324.0 641.0,1416.0 782.0,1416.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,1324.0 C 641.0,1324.0 641.0,1416.0 782.0,1416.0" fill="none" stroke="#64748b" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-200 — Latest: #54 (6.54%)</title></path>
+<path d="M 218.0,726.0 C 359.0,726.0 359.0,1301.0 500.0,1301.0 M 500.0,1301.0 C 641.0,1301.0 641.0,1393.0 782.0,1393.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,726.0 C 359.0,726.0 359.0,1301.0 500.0,1301.0 M 500.0,1301.0 C 641.0,1301.0 641.0,1393.0 782.0,1393.0" fill="none" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-314 — Latest: #54 (6.54%)</title></path>
+<path d="M 500.0,1278.0 C 641.0,1278.0 641.0,1370.0 782.0,1370.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,1278.0 C 641.0,1278.0 641.0,1370.0 782.0,1370.0" fill="none" stroke="#6366f1" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-037 — Latest: #53 (8.08%)</title></path>
+<path d="M 218.0,703.0 C 359.0,703.0 359.0,1255.0 500.0,1255.0 M 500.0,1255.0 C 641.0,1255.0 641.0,1347.0 782.0,1347.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,703.0 C 359.0,703.0 359.0,1255.0 500.0,1255.0 M 500.0,1255.0 C 641.0,1255.0 641.0,1347.0 782.0,1347.0" fill="none" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>QiLin (ECM-178) — Latest: #52 (9.62%)</title></path>
+<path d="M 500.0,1232.0 C 641.0,1232.0 641.0,1324.0 782.0,1324.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,1232.0 C 641.0,1232.0 641.0,1324.0 782.0,1324.0" fill="none" stroke="#818cf8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-057 — Latest: #51 (11.54%)</title></path>
+<path d="M 218.0,680.0 C 359.0,680.0 359.0,1209.0 500.0,1209.0 M 500.0,1209.0 C 641.0,1209.0 641.0,1301.0 782.0,1301.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,680.0 C 359.0,680.0 359.0,1209.0 500.0,1209.0 M 500.0,1209.0 C 641.0,1209.0 641.0,1301.0 782.0,1301.0" fill="none" stroke="#64748b" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-043 — Latest: #50 (13.85%)</title></path>
+<path d="M 218.0,657.0 C 359.0,657.0 359.0,1186.0 500.0,1186.0 M 500.0,1186.0 C 641.0,1186.0 641.0,1278.0 782.0,1278.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,657.0 C 359.0,657.0 359.0,1186.0 500.0,1186.0 M 500.0,1186.0 C 641.0,1186.0 641.0,1278.0 782.0,1278.0" fill="none" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-384 — Latest: #49 (14.62%)</title></path>
+<path d="M 500.0,1163.0 C 641.0,1163.0 641.0,1255.0 782.0,1255.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,1163.0 C 641.0,1163.0 641.0,1255.0 782.0,1255.0" fill="none" stroke="#6366f1" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-364 — Latest: #48 (31.54%)</title></path>
+<path d="M 218.0,611.0 C 359.0,611.0 359.0,1140.0 500.0,1140.0 M 500.0,1140.0 C 641.0,1140.0 641.0,1232.0 782.0,1232.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,611.0 C 359.0,611.0 359.0,1140.0 500.0,1140.0 M 500.0,1140.0 C 641.0,1140.0 641.0,1232.0 782.0,1232.0" fill="none" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-226 — Latest: #47 (35.77%)</title></path>
+<path d="M 500.0,1117.0 C 641.0,1117.0 641.0,1209.0 782.0,1209.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,1117.0 C 641.0,1117.0 641.0,1209.0 782.0,1209.0" fill="none" stroke="#818cf8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-035 — Latest: #46 (36.92%)</title></path>
+<path d="M 218.0,588.0 C 359.0,588.0 359.0,1094.0 500.0,1094.0 M 500.0,1094.0 C 641.0,1094.0 641.0,1186.0 782.0,1186.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,588.0 C 359.0,588.0 359.0,1094.0 500.0,1094.0 M 500.0,1094.0 C 641.0,1094.0 641.0,1186.0 782.0,1186.0" fill="none" stroke="#64748b" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>SEAC (ECM-074) — Latest: #45 (37.69%)</title></path>
+<path d="M 500.0,1071.0 C 641.0,1071.0 641.0,1140.0 782.0,1140.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,1071.0 C 641.0,1071.0 641.0,1140.0 782.0,1140.0" fill="none" stroke="#6366f1" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-141 — Latest: #43 (41.92%)</title></path>
+<path d="M 500.0,1048.0 C 641.0,1048.0 641.0,1117.0 782.0,1117.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,1048.0 C 641.0,1048.0 641.0,1117.0 782.0,1117.0" fill="none" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-158 — Latest: #42 (48.08%)</title></path>
+<path d="M 500.0,1025.0 C 641.0,1025.0 641.0,1094.0 782.0,1094.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,1025.0 C 641.0,1025.0 641.0,1094.0 782.0,1094.0" fill="none" stroke="#818cf8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-413 — Latest: #41 (53.08%)</title></path>
+<path d="M 218.0,542.0 C 359.0,542.0 359.0,1002.0 500.0,1002.0 M 500.0,1002.0 C 641.0,1002.0 641.0,1048.0 782.0,1048.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,542.0 C 359.0,542.0 359.0,1002.0 500.0,1002.0 M 500.0,1002.0 C 641.0,1002.0 641.0,1048.0 782.0,1048.0" fill="none" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>MIC (ECM-022) — Latest: #39 (55.77%)</title></path>
+<path d="M 218.0,565.0 C 359.0,565.0 359.0,979.0 500.0,979.0 M 500.0,979.0 C 641.0,979.0 641.0,1025.0 782.0,1025.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,565.0 C 359.0,565.0 359.0,979.0 500.0,979.0 M 500.0,979.0 C 641.0,979.0 641.0,1025.0 782.0,1025.0" fill="none" stroke="#6366f1" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-042 — Latest: #38 (59.62%)</title></path>
+<path d="M 500.0,956.0 C 641.0,956.0 641.0,1002.0 782.0,1002.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,956.0 C 641.0,956.0 641.0,1002.0 782.0,1002.0" fill="none" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-404 — Latest: #37 (60.00%)</title></path>
+<path d="M 218.0,519.0 C 359.0,519.0 359.0,933.0 500.0,933.0 M 500.0,933.0 C 641.0,933.0 641.0,979.0 782.0,979.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,519.0 C 359.0,519.0 359.0,933.0 500.0,933.0 M 500.0,933.0 C 641.0,933.0 641.0,979.0 782.0,979.0" fill="none" stroke="#818cf8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-214 — Latest: #36 (69.62%)</title></path>
+<path d="M 500.0,910.0 C 641.0,910.0 641.0,956.0 782.0,956.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,910.0 C 641.0,910.0 641.0,956.0 782.0,956.0" fill="none" stroke="#64748b" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-256 — Latest: #35 (70.00%)</title></path>
+<path d="M 500.0,887.0 C 641.0,887.0 641.0,933.0 782.0,933.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,887.0 C 641.0,887.0 641.0,933.0 782.0,933.0" fill="none" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-223 — Latest: #34 (70.00%)</title></path>
+<path d="M 218.0,496.0 C 359.0,496.0 359.0,864.0 500.0,864.0 M 500.0,864.0 C 641.0,864.0 641.0,910.0 782.0,910.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,496.0 C 359.0,496.0 359.0,864.0 500.0,864.0 M 500.0,864.0 C 641.0,864.0 641.0,910.0 782.0,910.0" fill="none" stroke="#6366f1" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-101 — Latest: #33 (72.31%)</title></path>
+<path d="M 500.0,841.0 C 641.0,841.0 641.0,887.0 782.0,887.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,841.0 C 641.0,841.0 641.0,887.0 782.0,887.0" fill="none" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-154 — Latest: #32 (72.69%)</title></path>
+<path d="M 218.0,473.0 C 359.0,473.0 359.0,818.0 500.0,818.0 M 500.0,818.0 C 641.0,818.0 641.0,864.0 782.0,864.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,473.0 C 359.0,473.0 359.0,818.0 500.0,818.0 M 500.0,818.0 C 641.0,818.0 641.0,864.0 782.0,864.0" fill="none" stroke="#818cf8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-351 — Latest: #31 (75.38%)</title></path>
+<path d="M 218.0,381.0 C 359.0,381.0 359.0,703.0 500.0,703.0 M 500.0,703.0 C 641.0,703.0 641.0,841.0 782.0,841.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,381.0 C 359.0,381.0 359.0,703.0 500.0,703.0 M 500.0,703.0 C 641.0,703.0 641.0,841.0 782.0,841.0" fill="none" stroke="#64748b" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-254 — Latest: #30 (80.77%)</title></path>
+<path d="M 500.0,795.0 C 641.0,795.0 641.0,818.0 782.0,818.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,795.0 C 641.0,795.0 641.0,818.0 782.0,818.0" fill="none" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-425 — Latest: #29 (81.92%)</title></path>
+<path d="M 218.0,427.0 C 359.0,427.0 359.0,772.0 500.0,772.0 M 500.0,772.0 C 641.0,772.0 641.0,795.0 782.0,795.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,427.0 C 359.0,427.0 359.0,772.0 500.0,772.0 M 500.0,772.0 C 641.0,772.0 641.0,795.0 782.0,795.0" fill="none" stroke="#6366f1" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-379 — Latest: #28 (81.92%)</title></path>
+<path d="M 218.0,634.0 C 359.0,634.0 359.0,749.0 500.0,749.0 M 500.0,749.0 C 641.0,749.0 641.0,772.0 782.0,772.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,634.0 C 359.0,634.0 359.0,749.0 500.0,749.0 M 500.0,749.0 C 641.0,749.0 641.0,772.0 782.0,772.0" fill="none" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-186 — Latest: #27 (82.69%)</title></path>
+<path d="M 500.0,726.0 C 641.0,726.0 641.0,749.0 782.0,749.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,726.0 C 641.0,726.0 641.0,749.0 782.0,749.0" fill="none" stroke="#818cf8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-412 — Latest: #26 (83.46%)</title></path>
+<path d="M 500.0,680.0 C 641.0,680.0 641.0,726.0 782.0,726.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,680.0 C 641.0,680.0 641.0,726.0 782.0,726.0" fill="none" stroke="#64748b" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-362 — Latest: #25 (85.38%)</title></path>
+<path d="M 500.0,657.0 C 641.0,657.0 641.0,703.0 782.0,703.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,657.0 C 641.0,657.0 641.0,703.0 782.0,703.0" fill="none" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-313 — Latest: #24 (88.46%)</title></path>
+<path d="M 500.0,634.0 C 641.0,634.0 641.0,680.0 782.0,680.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,634.0 C 641.0,634.0 641.0,680.0 782.0,680.0" fill="none" stroke="#6366f1" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-324 — Latest: #23 (88.85%)</title></path>
+<path d="M 500.0,611.0 C 641.0,611.0 641.0,657.0 782.0,657.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,611.0 C 641.0,611.0 641.0,657.0 782.0,657.0" fill="none" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-001 — Latest: #22 (89.23%)</title></path>
+<path d="M 218.0,358.0 C 359.0,358.0 359.0,588.0 500.0,588.0 M 500.0,588.0 C 641.0,588.0 641.0,634.0 782.0,634.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,358.0 C 359.0,358.0 359.0,588.0 500.0,588.0 M 500.0,588.0 C 641.0,588.0 641.0,634.0 782.0,634.0" fill="none" stroke="#818cf8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>manexus (ECM-152) — Latest: #21 (89.62%)</title></path>
+<path d="M 500.0,565.0 C 641.0,565.0 641.0,611.0 782.0,611.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,565.0 C 641.0,565.0 641.0,611.0 782.0,611.0" fill="none" stroke="#60a5fa" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-130 — Latest: #20 (89.62%)</title></path>
+<path d="M 500.0,542.0 C 641.0,542.0 641.0,588.0 782.0,588.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,542.0 C 641.0,542.0 641.0,588.0 782.0,588.0" fill="none" stroke="#06b6d4" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-368 — Latest: #19 (91.54%)</title></path>
+<path d="M 500.0,496.0 C 641.0,496.0 641.0,565.0 782.0,565.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,496.0 C 641.0,496.0 641.0,565.0 782.0,565.0" fill="none" stroke="#22d3ee" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-361 — Latest: #18 (96.15%)</title></path>
+<path d="M 500.0,473.0 C 641.0,473.0 641.0,519.0 782.0,519.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,473.0 C 641.0,473.0 641.0,519.0 782.0,519.0" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-333 — Latest: #16 (97.69%)</title></path>
+<path d="M 500.0,450.0 C 641.0,450.0 641.0,496.0 782.0,496.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,450.0 C 641.0,450.0 641.0,496.0 782.0,496.0" fill="none" stroke="#60a5fa" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-396 — Latest: #15 (98.08%)</title></path>
+<path d="M 218.0,312.0 C 359.0,312.0 359.0,427.0 500.0,427.0 M 500.0,427.0 C 641.0,427.0 641.0,473.0 782.0,473.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,312.0 C 359.0,312.0 359.0,427.0 500.0,427.0 M 500.0,427.0 C 641.0,427.0 641.0,473.0 782.0,473.0" fill="none" stroke="#06b6d4" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-194 — Latest: #14 (98.46%)</title></path>
+<path d="M 218.0,404.0 C 359.0,404.0 359.0,404.0 500.0,404.0 M 500.0,404.0 C 641.0,404.0 641.0,450.0 782.0,450.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,404.0 C 359.0,404.0 359.0,404.0 500.0,404.0 M 500.0,404.0 C 641.0,404.0 641.0,450.0 782.0,450.0" fill="none" stroke="#22d3ee" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-246 — Latest: #13 (98.46%)</title></path>
+<path d="M 218.0,450.0 C 359.0,450.0 359.0,381.0 500.0,381.0 M 500.0,381.0 C 641.0,381.0 641.0,427.0 782.0,427.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,450.0 C 359.0,450.0 359.0,381.0 500.0,381.0 M 500.0,381.0 C 641.0,381.0 641.0,427.0 782.0,427.0" fill="none" stroke="#0ea5e9" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-276 — Latest: #12 (98.46%)</title></path>
+<path d="M 500.0,358.0 C 641.0,358.0 641.0,404.0 782.0,404.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,358.0 C 641.0,358.0 641.0,404.0 782.0,404.0" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-309 — Latest: #11 (100.00%)</title></path>
+<path d="M 218.0,335.0 C 359.0,335.0 359.0,519.0 500.0,519.0 M 500.0,519.0 C 641.0,519.0 641.0,381.0 782.0,381.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,335.0 C 359.0,335.0 359.0,519.0 500.0,519.0 M 500.0,519.0 C 641.0,519.0 641.0,381.0 782.0,381.0" fill="none" stroke="#f59e0b" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-080 — Latest: #10 (100.00%)</title></path>
+<path d="M 500.0,335.0 C 641.0,335.0 641.0,358.0 782.0,358.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,335.0 C 641.0,335.0 641.0,358.0 782.0,358.0" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-011 — Latest: #9 (100.00%)</title></path>
+<path d="M 218.0,266.0 C 359.0,266.0 359.0,312.0 500.0,312.0 M 500.0,312.0 C 641.0,312.0 641.0,335.0 782.0,335.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,266.0 C 359.0,266.0 359.0,312.0 500.0,312.0 M 500.0,312.0 C 641.0,312.0 641.0,335.0 782.0,335.0" fill="none" stroke="#d97706" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-174 — Latest: #8 (100.00%)</title></path>
+<path d="M 500.0,289.0 C 641.0,289.0 641.0,312.0 782.0,312.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 500.0,289.0 C 641.0,289.0 641.0,312.0 782.0,312.0" fill="none" stroke="#fcd34d" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-394 — Latest: #7 (100.00%)</title></path>
+<path d="M 218.0,243.0 C 359.0,243.0 359.0,266.0 500.0,266.0 M 500.0,266.0 C 641.0,266.0 641.0,289.0 782.0,289.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,243.0 C 359.0,243.0 359.0,266.0 500.0,266.0 M 500.0,266.0 C 641.0,266.0 641.0,289.0 782.0,289.0" fill="none" stroke="#f43f5e" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-192 — Latest: #6 (100.00%)</title></path>
+<path d="M 218.0,220.0 C 359.0,220.0 359.0,243.0 500.0,243.0 M 500.0,243.0 C 641.0,243.0 641.0,266.0 782.0,266.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,220.0 C 359.0,220.0 359.0,243.0 500.0,243.0 M 500.0,243.0 C 641.0,243.0 641.0,266.0 782.0,266.0" fill="none" stroke="#fb7185" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-060 — Latest: #5 (100.00%)</title></path>
+<path d="M 218.0,197.0 C 359.0,197.0 359.0,220.0 500.0,220.0 M 500.0,220.0 C 641.0,220.0 641.0,243.0 782.0,243.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,197.0 C 359.0,197.0 359.0,220.0 500.0,220.0 M 500.0,220.0 C 641.0,220.0 641.0,243.0 782.0,243.0" fill="none" stroke="#e11d48" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-237 — Latest: #4 (100.00%)</title></path>
+<path d="M 218.0,174.0 C 359.0,174.0 359.0,197.0 500.0,197.0 M 500.0,197.0 C 641.0,197.0 641.0,220.0 782.0,220.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,174.0 C 359.0,174.0 359.0,197.0 500.0,197.0 M 500.0,197.0 C 641.0,197.0 641.0,220.0 782.0,220.0" fill="none" stroke="#fda4af" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-180 — Latest: #3 (100.00%)</title></path>
+<path d="M 218.0,289.0 C 359.0,289.0 359.0,174.0 500.0,174.0 M 500.0,174.0 C 641.0,174.0 641.0,174.0 782.0,174.0" fill="none" stroke="#0b1426" stroke-width="5.4" stroke-linecap="round"/>
+<path d="M 218.0,289.0 C 359.0,289.0 359.0,174.0 500.0,174.0 M 500.0,174.0 C 641.0,174.0 641.0,174.0 782.0,174.0" fill="none" stroke="#fb7185" stroke-width="2.8" stroke-linecap="round" stroke-opacity="0.92"><title>ECM-301 — Latest: #1 (100.00%)</title></path>
+<circle cx="500.0" cy="1393.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1393.0" r="4.6" fill="#6366f1" stroke="#ffffff" stroke-width="2"><title>ECM-327 · Rank #54 on 24 Dec 2026 · Score: 0.00% · Submitted: 13 Dec 2026</title></circle>
+<circle cx="218.0" cy="749.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="749.0" r="4.6" fill="#a78bfa" stroke="#ffffff" stroke-width="2"><title>VeenaTech (ECM-047) · Rank #26 on 14 Dec 2026 · Score: 0.77% · Submitted: 30 Oct 2026</title></circle>
+<circle cx="500.0" cy="1347.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1347.0" r="4.6" fill="#818cf8" stroke="#ffffff" stroke-width="2"><title>ECM-136 · Rank #52 on 24 Dec 2026 · Score: 3.46% · Submitted: 8 Dec 2026, 12:16</title></circle>
+<circle cx="500.0" cy="1324.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1324.0" r="4.6" fill="#64748b" stroke="#ffffff" stroke-width="2"><title>ECM-200 · Rank #50 on 24 Dec 2026 · Score: 6.54% · Submitted: 9 Dec 2026</title></circle>
+<circle cx="218.0" cy="726.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="726.0" r="4.6" fill="#94a3b8" stroke="#ffffff" stroke-width="2"><title>ECM-314 · Rank #25 on 14 Dec 2026 · Score: 6.54% · Submitted: 30 Nov 2026, 03:01</title></circle>
+<circle cx="500.0" cy="1278.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1278.0" r="4.6" fill="#6366f1" stroke="#ffffff" stroke-width="2"><title>ECM-037 · Rank #49 on 24 Dec 2026 · Score: 8.08% · Submitted: 18 Dec 2026</title></circle>
+<circle cx="218.0" cy="703.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="703.0" r="4.6" fill="#a78bfa" stroke="#ffffff" stroke-width="2"><title>QiLin (ECM-178) · Rank #24 on 14 Dec 2026 · Score: 9.62% · Submitted: 21 Nov 2026, 22:47</title></circle>
+<circle cx="500.0" cy="1232.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1232.0" r="4.6" fill="#818cf8" stroke="#ffffff" stroke-width="2"><title>ECM-057 · Rank #47 on 24 Dec 2026 · Score: 11.54% · Submitted: 8 Dec 2026</title></circle>
+<circle cx="218.0" cy="680.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="680.0" r="4.6" fill="#64748b" stroke="#ffffff" stroke-width="2"><title>ECM-043 · Rank #23 on 14 Dec 2026 · Score: 10.00% · Submitted: 7 Dec 2026, 14:47</title></circle>
+<circle cx="500.0" cy="1209.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1209.0" r="4.6" fill="#64748b" stroke="#ffffff" stroke-width="2"><title>ECM-043 · Rank #46 on 24 Dec 2026 · Score: 13.85% · Submitted: 12 Dec 2026</title></circle>
+<circle cx="218.0" cy="657.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="657.0" r="4.6" fill="#94a3b8" stroke="#ffffff" stroke-width="2"><title>ECM-384 · Rank #22 on 14 Dec 2026 · Score: 14.62% · Submitted: 7 Dec 2026, 21:02</title></circle>
+<circle cx="500.0" cy="1163.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1163.0" r="4.6" fill="#6366f1" stroke="#ffffff" stroke-width="2"><title>ECM-364 · Rank #44 on 24 Dec 2026 · Score: 31.54% · Submitted: 11 Dec 2026</title></circle>
+<circle cx="218.0" cy="611.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="611.0" r="4.6" fill="#a78bfa" stroke="#ffffff" stroke-width="2"><title>ECM-226 · Rank #20 on 14 Dec 2026 · Score: 35.77% · Submitted: 1 Dec 2026</title></circle>
+<circle cx="500.0" cy="1117.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1117.0" r="4.6" fill="#818cf8" stroke="#ffffff" stroke-width="2"><title>ECM-035 · Rank #42 on 24 Dec 2026 · Score: 36.92% · Submitted: 10 Dec 2026</title></circle>
+<circle cx="218.0" cy="588.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="588.0" r="4.6" fill="#64748b" stroke="#ffffff" stroke-width="2"><title>SEAC (ECM-074) · Rank #19 on 14 Dec 2026 · Score: 37.69% · Submitted: 18 Nov 2026, 06:34</title></circle>
+<circle cx="782.0" cy="1163.0" r="6.8" fill="#0b1426"/>
+<circle cx="782.0" cy="1163.0" r="4.6" fill="#94a3b8" stroke="#ffffff" stroke-width="2"><title>ECM-224 · Rank #44 on 25 Dec 2026 · Score: 40.77% · Submitted: 14 Dec 2026</title></circle>
+<circle cx="500.0" cy="1071.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1071.0" r="4.6" fill="#6366f1" stroke="#ffffff" stroke-width="2"><title>ECM-141 · Rank #40 on 24 Dec 2026 · Score: 41.92% · Submitted: 6 Dec 2026</title></circle>
+<circle cx="500.0" cy="1048.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1048.0" r="4.6" fill="#a78bfa" stroke="#ffffff" stroke-width="2"><title>ECM-158 · Rank #39 on 24 Dec 2026 · Score: 48.08% · Submitted: 28 Nov 2026</title></circle>
+<circle cx="500.0" cy="1025.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1025.0" r="4.6" fill="#818cf8" stroke="#ffffff" stroke-width="2"><title>ECM-413 · Rank #38 on 24 Dec 2026 · Score: 53.08% · Submitted: 12 Dec 2026</title></circle>
+<circle cx="782.0" cy="1071.0" r="6.8" fill="#0b1426"/>
+<circle cx="782.0" cy="1071.0" r="4.6" fill="#64748b" stroke="#ffffff" stroke-width="2"><title>ECM-417 · Rank #40 on 25 Dec 2026 · Score: 55.00% · Submitted: 13 Dec 2026</title></circle>
+<circle cx="218.0" cy="542.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="542.0" r="4.6" fill="#94a3b8" stroke="#ffffff" stroke-width="2"><title>MIC (ECM-022) · Rank #17 on 14 Dec 2026 · Score: 66.15% · Submitted: 23 Nov 2026, 21:14</title></circle>
+<circle cx="500.0" cy="1002.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="1002.0" r="4.6" fill="#94a3b8" stroke="#ffffff" stroke-width="2"><title>MIC (ECM-022) · Rank #37 on 24 Dec 2026 · Score: 55.77% · Submitted: 10 Dec 2026</title></circle>
+<circle cx="218.0" cy="565.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="565.0" r="4.6" fill="#6366f1" stroke="#ffffff" stroke-width="2"><title>ECM-042 · Rank #18 on 14 Dec 2026 · Score: 59.62% · Submitted: 30 Nov 2026, 17:44</title></circle>
+<circle cx="500.0" cy="956.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="956.0" r="4.6" fill="#a78bfa" stroke="#ffffff" stroke-width="2"><title>ECM-404 · Rank #35 on 24 Dec 2026 · Score: 60.00% · Submitted: 12 Dec 2026</title></circle>
+<circle cx="218.0" cy="519.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="519.0" r="4.6" fill="#818cf8" stroke="#ffffff" stroke-width="2"><title>ECM-214 · Rank #16 on 14 Dec 2026 · Score: 69.62% · Submitted: 9 Dec 2026, 06:31</title></circle>
+<circle cx="500.0" cy="910.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="910.0" r="4.6" fill="#64748b" stroke="#ffffff" stroke-width="2"><title>ECM-256 · Rank #33 on 24 Dec 2026 · Score: 70.00% · Submitted: 11 Dec 2026</title></circle>
+<circle cx="500.0" cy="887.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="887.0" r="4.6" fill="#94a3b8" stroke="#ffffff" stroke-width="2"><title>ECM-223 · Rank #32 on 24 Dec 2026 · Score: 70.00% · Submitted: 9 Dec 2026</title></circle>
+<circle cx="218.0" cy="496.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="496.0" r="4.6" fill="#6366f1" stroke="#ffffff" stroke-width="2"><title>ECM-101 · Rank #15 on 14 Dec 2026 · Score: 72.31% · Submitted: 25 Nov 2026, 15:43</title></circle>
+<circle cx="500.0" cy="841.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="841.0" r="4.6" fill="#a78bfa" stroke="#ffffff" stroke-width="2"><title>ECM-154 · Rank #30 on 24 Dec 2026 · Score: 72.69% · Submitted: 16 Dec 2026</title></circle>
+<circle cx="218.0" cy="473.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="473.0" r="4.6" fill="#818cf8" stroke="#ffffff" stroke-width="2"><title>ECM-351 · Rank #14 on 14 Dec 2026 · Score: 75.38% · Submitted: 5 Dec 2026</title></circle>
+<circle cx="218.0" cy="381.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="381.0" r="4.6" fill="#64748b" stroke="#ffffff" stroke-width="2"><title>ECM-254 · Rank #10 on 14 Dec 2026 · Score: 83.85% · Submitted: 3 Dec 2026, 09:49</title></circle>
+<circle cx="782.0" cy="841.0" r="6.8" fill="#0b1426"/>
+<circle cx="782.0" cy="841.0" r="4.6" fill="#64748b" stroke="#ffffff" stroke-width="2"><title>ECM-254 · Rank #30 on 25 Dec 2026 · Score: 80.77% · Submitted: 14 Dec 2026</title></circle>
+<circle cx="500.0" cy="795.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="795.0" r="4.6" fill="#94a3b8" stroke="#ffffff" stroke-width="2"><title>ECM-425 · Rank #28 on 24 Dec 2026 · Score: 81.92% · Submitted: 12 Dec 2026</title></circle>
+<circle cx="218.0" cy="427.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="427.0" r="4.6" fill="#6366f1" stroke="#ffffff" stroke-width="2"><title>ECM-379 · Rank #12 on 14 Dec 2026 · Score: 81.92% · Submitted: 8 Dec 2026, 01:52</title></circle>
+<circle cx="218.0" cy="634.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="634.0" r="4.6" fill="#a78bfa" stroke="#ffffff" stroke-width="2"><title>ECM-186 · Rank #21 on 14 Dec 2026 · Score: 35.38% · Submitted: 1 Dec 2026, 15:52</title></circle>
+<circle cx="500.0" cy="749.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="749.0" r="4.6" fill="#a78bfa" stroke="#ffffff" stroke-width="2"><title>ECM-186 · Rank #26 on 24 Dec 2026 · Score: 82.69% · Submitted: 12 Dec 2026</title></circle>
+<circle cx="500.0" cy="726.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="726.0" r="4.6" fill="#818cf8" stroke="#ffffff" stroke-width="2"><title>ECM-412 · Rank #25 on 24 Dec 2026 · Score: 83.46% · Submitted: 14 Dec 2026</title></circle>
+<circle cx="500.0" cy="680.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="680.0" r="4.6" fill="#64748b" stroke="#ffffff" stroke-width="2"><title>ECM-362 · Rank #23 on 24 Dec 2026 · Score: 85.38% · Submitted: 10 Dec 2026</title></circle>
+<circle cx="500.0" cy="657.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="657.0" r="4.6" fill="#94a3b8" stroke="#ffffff" stroke-width="2"><title>ECM-313 · Rank #22 on 24 Dec 2026 · Score: 88.46% · Submitted: 10 Dec 2026, 14:15</title></circle>
+<circle cx="500.0" cy="634.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="634.0" r="4.6" fill="#6366f1" stroke="#ffffff" stroke-width="2"><title>ECM-324 · Rank #21 on 24 Dec 2026 · Score: 88.85% · Submitted: 14 Dec 2026</title></circle>
+<circle cx="500.0" cy="611.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="611.0" r="4.6" fill="#a78bfa" stroke="#ffffff" stroke-width="2"><title>ECM-001 · Rank #20 on 24 Dec 2026 · Score: 89.23% · Submitted: 12 Dec 2026</title></circle>
+<circle cx="218.0" cy="358.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="358.0" r="4.6" fill="#818cf8" stroke="#ffffff" stroke-width="2"><title>manexus (ECM-152) · Rank #9 on 14 Dec 2026 · Score: 89.23% · Submitted: 7 Dec 2026</title></circle>
+<circle cx="500.0" cy="588.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="588.0" r="4.6" fill="#818cf8" stroke="#ffffff" stroke-width="2"><title>manexus (ECM-152) · Rank #19 on 24 Dec 2026 · Score: 89.62% · Submitted: 16 Dec 2026</title></circle>
+<circle cx="500.0" cy="565.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="565.0" r="4.6" fill="#60a5fa" stroke="#ffffff" stroke-width="2"><title>ECM-130 · Rank #18 on 24 Dec 2026 · Score: 89.62% · Submitted: 9 Dec 2026</title></circle>
+<circle cx="500.0" cy="542.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="542.0" r="4.6" fill="#06b6d4" stroke="#ffffff" stroke-width="2"><title>ECM-368 · Rank #17 on 24 Dec 2026 · Score: 91.54% · Submitted: 8 Dec 2026</title></circle>
+<circle cx="500.0" cy="496.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="496.0" r="4.6" fill="#22d3ee" stroke="#ffffff" stroke-width="2"><title>ECM-361 · Rank #15 on 24 Dec 2026 · Score: 96.15% · Submitted: 9 Dec 2026</title></circle>
+<circle cx="782.0" cy="542.0" r="6.8" fill="#0b1426"/>
+<circle cx="782.0" cy="542.0" r="4.6" fill="#0ea5e9" stroke="#ffffff" stroke-width="2"><title>ECM-149 · Rank #17 on 25 Dec 2026 · Score: 96.92% · Submitted: 13 Dec 2026</title></circle>
+<circle cx="500.0" cy="473.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="473.0" r="4.6" fill="#38bdf8" stroke="#ffffff" stroke-width="2"><title>ECM-333 · Rank #14 on 24 Dec 2026 · Score: 97.69% · Submitted: 15 Dec 2026</title></circle>
+<circle cx="500.0" cy="450.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="450.0" r="4.6" fill="#60a5fa" stroke="#ffffff" stroke-width="2"><title>ECM-396 · Rank #13 on 24 Dec 2026 · Score: 98.08% · Submitted: 12 Dec 2026</title></circle>
+<circle cx="218.0" cy="312.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="312.0" r="4.6" fill="#06b6d4" stroke="#ffffff" stroke-width="2"><title>ECM-194 · Rank #7 on 14 Dec 2026 · Score: 98.46% · Submitted: 7 Dec 2026, 16:32</title></circle>
+<circle cx="218.0" cy="404.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="404.0" r="4.6" fill="#22d3ee" stroke="#ffffff" stroke-width="2"><title>ECM-246 · Rank #11 on 14 Dec 2026 · Score: 83.85% · Submitted: 3 Dec 2026, 21:38</title></circle>
+<circle cx="500.0" cy="404.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="404.0" r="4.6" fill="#22d3ee" stroke="#ffffff" stroke-width="2"><title>ECM-246 · Rank #11 on 24 Dec 2026 · Score: 98.46% · Submitted: 10 Dec 2026</title></circle>
+<circle cx="218.0" cy="450.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="450.0" r="4.6" fill="#0ea5e9" stroke="#ffffff" stroke-width="2"><title>ECM-276 · Rank #13 on 14 Dec 2026 · Score: 76.92% · Submitted: 2 Dec 2026, 04:48</title></circle>
+<circle cx="500.0" cy="381.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="381.0" r="4.6" fill="#0ea5e9" stroke="#ffffff" stroke-width="2"><title>ECM-276 · Rank #10 on 24 Dec 2026 · Score: 98.46% · Submitted: 12 Dec 2026</title></circle>
+<circle cx="500.0" cy="358.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="358.0" r="4.6" fill="#38bdf8" stroke="#ffffff" stroke-width="2"><title>ECM-309 · Rank #9 on 24 Dec 2026 · Score: 100.00% · Submitted: 3 Dec 2026</title></circle>
+<circle cx="218.0" cy="335.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="335.0" r="4.6" fill="#f59e0b" stroke="#ffffff" stroke-width="2"><title>ECM-080 · Rank #8 on 14 Dec 2026 · Score: 92.31% · Submitted: 2 Dec 2026, 11:05</title></circle>
+<circle cx="782.0" cy="381.0" r="6.8" fill="#0b1426"/>
+<circle cx="782.0" cy="381.0" r="4.6" fill="#f59e0b" stroke="#ffffff" stroke-width="2"><title>ECM-080 · Rank #10 on 25 Dec 2026 · Score: 100.00% · Submitted: 15 Dec 2026</title></circle>
+<circle cx="500.0" cy="335.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="335.0" r="4.6" fill="#fbbf24" stroke="#ffffff" stroke-width="2"><title>ECM-011 · Rank #8 on 24 Dec 2026 · Score: 100.00% · Submitted: 14 Dec 2026</title></circle>
+<circle cx="218.0" cy="266.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="266.0" r="4.6" fill="#d97706" stroke="#ffffff" stroke-width="2"><title>ECM-174 · Rank #5 on 14 Dec 2026 · Score: 100.00% · Submitted: 7 Dec 2026, 08:28</title></circle>
+<circle cx="500.0" cy="289.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="289.0" r="4.6" fill="#fcd34d" stroke="#ffffff" stroke-width="2"><title>ECM-394 · Rank #6 on 24 Dec 2026 · Score: 100.00% · Submitted: 15 Dec 2026</title></circle>
+<circle cx="218.0" cy="243.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="243.0" r="4.6" fill="#f43f5e" stroke="#ffffff" stroke-width="2"><title>ECM-192 · Rank #4 on 14 Dec 2026 · Score: 100.00% · Submitted: 2 Dec 2026</title></circle>
+<circle cx="218.0" cy="220.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="220.0" r="4.6" fill="#fb7185" stroke="#ffffff" stroke-width="2"><title>ECM-060 · Rank #3 on 14 Dec 2026 · Score: 100.00% · Submitted: 7 Dec 2026</title></circle>
+<circle cx="218.0" cy="197.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="197.0" r="4.6" fill="#e11d48" stroke="#ffffff" stroke-width="2"><title>ECM-237 · Rank #2 on 14 Dec 2026 · Score: 100.00% · Submitted: 7 Dec 2026</title></circle>
+<circle cx="218.0" cy="174.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="174.0" r="4.6" fill="#fda4af" stroke="#ffffff" stroke-width="2"><title>ECM-180 · Rank #1 on 14 Dec 2026 · Score: 100.00% · Submitted: 6 Dec 2026, 10:28</title></circle>
+<circle cx="782.0" cy="197.0" r="6.8" fill="#0b1426"/>
+<circle cx="782.0" cy="197.0" r="4.6" fill="#f43f5e" stroke="#ffffff" stroke-width="2"><title>ECM-145 · Rank #2 on 25 Dec 2026 · Score: 100.00% · Submitted: 14 Dec 2026</title></circle>
+<circle cx="218.0" cy="289.0" r="6.8" fill="#0b1426"/>
+<circle cx="218.0" cy="289.0" r="4.6" fill="#fb7185" stroke="#ffffff" stroke-width="2"><title>ECM-301 · Rank #6 on 14 Dec 2026 · Score: 98.46% · Submitted: 7 Dec 2026, 11:48</title></circle>
+<circle cx="500.0" cy="174.0" r="6.8" fill="#0b1426"/>
+<circle cx="500.0" cy="174.0" r="4.6" fill="#fb7185" stroke="#ffffff" stroke-width="2"><title>ECM-301 · Rank #1 on 24 Dec 2026 · Score: 100.00% · Submitted: 15 Dec 2026</title></circle>
+</g>
+<text x="48" y="293.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">6</text>
+<text x="58" y="293.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-301</text>
+<text x="200.0" y="293.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">98.46%</text>
+<text x="48" y="178.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">1</text>
+<text x="58" y="178.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-180</text>
+<text x="200.0" y="178.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="48" y="201.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">2</text>
+<text x="58" y="201.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-237</text>
+<text x="200.0" y="201.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="48" y="224.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">3</text>
+<text x="58" y="224.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-060</text>
+<text x="200.0" y="224.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="48" y="247.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">4</text>
+<text x="58" y="247.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-192</text>
+<text x="200.0" y="247.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="48" y="270.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">5</text>
+<text x="58" y="270.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-174</text>
+<text x="200.0" y="270.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="48" y="339.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">8</text>
+<text x="58" y="339.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-080</text>
+<text x="200.0" y="339.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">92.31%</text>
+<text x="48" y="454.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">13</text>
+<text x="58" y="454.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-276</text>
+<text x="200.0" y="454.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">76.92%</text>
+<text x="48" y="408.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">11</text>
+<text x="58" y="408.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-246</text>
+<text x="200.0" y="408.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">83.85%</text>
+<text x="48" y="316.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">7</text>
+<text x="58" y="316.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-194</text>
+<text x="200.0" y="316.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">98.46%</text>
+<text x="48" y="362.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">9</text>
+<text x="58" y="362.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">manexus</text>
+<text x="200.0" y="362.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">89.23%</text>
+<text x="48" y="638.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">21</text>
+<text x="58" y="638.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-186</text>
+<text x="200.0" y="638.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">35.38%</text>
+<text x="48" y="431.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">12</text>
+<text x="58" y="431.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-379</text>
+<text x="200.0" y="431.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">81.92%</text>
+<text x="48" y="385.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">10</text>
+<text x="58" y="385.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-254</text>
+<text x="200.0" y="385.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">83.85%</text>
+<text x="48" y="477.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">14</text>
+<text x="58" y="477.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-351</text>
+<text x="200.0" y="477.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">75.38%</text>
+<text x="48" y="500.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">15</text>
+<text x="58" y="500.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-101</text>
+<text x="200.0" y="500.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">72.31%</text>
+<text x="48" y="523.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">16</text>
+<text x="58" y="523.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-214</text>
+<text x="200.0" y="523.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">69.62%</text>
+<text x="48" y="569.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">18</text>
+<text x="58" y="569.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-042</text>
+<text x="200.0" y="569.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">59.62%</text>
+<text x="48" y="546.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">17</text>
+<text x="58" y="546.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">MIC</text>
+<text x="200.0" y="546.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">66.15%</text>
+<text x="48" y="592.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">19</text>
+<text x="58" y="592.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">SEAC</text>
+<text x="200.0" y="592.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">37.69%</text>
+<text x="48" y="615.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">20</text>
+<text x="58" y="615.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-226</text>
+<text x="200.0" y="615.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">35.77%</text>
+<text x="48" y="661.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">22</text>
+<text x="58" y="661.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-384</text>
+<text x="200.0" y="661.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">14.62%</text>
+<text x="48" y="684.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">23</text>
+<text x="58" y="684.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-043</text>
+<text x="200.0" y="684.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">10.00%</text>
+<text x="48" y="707.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">24</text>
+<text x="58" y="707.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">QiLin</text>
+<text x="200.0" y="707.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">9.62%</text>
+<text x="48" y="730.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">25</text>
+<text x="58" y="730.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-314</text>
+<text x="200.0" y="730.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">6.54%</text>
+<text x="48" y="753.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="end">26</text>
+<text x="58" y="753.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">VeenaTech</text>
+<text x="200.0" y="753.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">0.77%</text>
+<text x="818.0" y="178.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">1</text>
+<text x="828.0" y="178.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-301</text>
+<text x="962.0" y="178.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="178.2" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">–</text>
+<text x="818.0" y="201.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">2</text>
+<text x="828.0" y="201.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-145</text>
+<text x="962.0" y="201.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="201.2" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▲ New</text>
+<text x="818.0" y="224.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">3</text>
+<text x="828.0" y="224.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-180</text>
+<text x="962.0" y="224.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="224.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="247.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">4</text>
+<text x="828.0" y="247.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-237</text>
+<text x="962.0" y="247.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="247.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="270.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">5</text>
+<text x="828.0" y="270.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-060</text>
+<text x="962.0" y="270.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="270.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="293.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">6</text>
+<text x="828.0" y="293.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-192</text>
+<text x="962.0" y="293.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="293.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="316.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">7</text>
+<text x="828.0" y="316.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-394</text>
+<text x="962.0" y="316.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="316.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="339.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">8</text>
+<text x="828.0" y="339.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-174</text>
+<text x="962.0" y="339.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="339.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="362.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">9</text>
+<text x="828.0" y="362.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-011</text>
+<text x="962.0" y="362.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="362.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="385.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">10</text>
+<text x="828.0" y="385.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-080</text>
+<text x="962.0" y="385.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="385.2" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▲6</text>
+<text x="818.0" y="408.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">11</text>
+<text x="828.0" y="408.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-309</text>
+<text x="962.0" y="408.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">100.00%</text>
+<text x="1012.0" y="408.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="431.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">12</text>
+<text x="828.0" y="431.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-276</text>
+<text x="962.0" y="431.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">98.46%</text>
+<text x="1012.0" y="431.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="454.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">13</text>
+<text x="828.0" y="454.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-246</text>
+<text x="962.0" y="454.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">98.46%</text>
+<text x="1012.0" y="454.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="477.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">14</text>
+<text x="828.0" y="477.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-194</text>
+<text x="962.0" y="477.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">98.46%</text>
+<text x="1012.0" y="477.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="500.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">15</text>
+<text x="828.0" y="500.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-396</text>
+<text x="962.0" y="500.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">98.08%</text>
+<text x="1012.0" y="500.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="523.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">16</text>
+<text x="828.0" y="523.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-333</text>
+<text x="962.0" y="523.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">97.69%</text>
+<text x="1012.0" y="523.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="546.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">17</text>
+<text x="828.0" y="546.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-149</text>
+<text x="962.0" y="546.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">96.92%</text>
+<text x="1012.0" y="546.2" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▲ New</text>
+<text x="818.0" y="569.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">18</text>
+<text x="828.0" y="569.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-361</text>
+<text x="962.0" y="569.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">96.15%</text>
+<text x="1012.0" y="569.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼3</text>
+<text x="818.0" y="592.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">19</text>
+<text x="828.0" y="592.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-368</text>
+<text x="962.0" y="592.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">91.54%</text>
+<text x="1012.0" y="592.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="615.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">20</text>
+<text x="828.0" y="615.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-130</text>
+<text x="962.0" y="615.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">89.62%</text>
+<text x="1012.0" y="615.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="638.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">21</text>
+<text x="828.0" y="638.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">manexus</text>
+<text x="962.0" y="638.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">89.62%</text>
+<text x="1012.0" y="638.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="661.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">22</text>
+<text x="828.0" y="661.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-001</text>
+<text x="962.0" y="661.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">89.23%</text>
+<text x="1012.0" y="661.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="684.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">23</text>
+<text x="828.0" y="684.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-324</text>
+<text x="962.0" y="684.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">88.85%</text>
+<text x="1012.0" y="684.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="707.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">24</text>
+<text x="828.0" y="707.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-313</text>
+<text x="962.0" y="707.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">88.46%</text>
+<text x="1012.0" y="707.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="730.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">25</text>
+<text x="828.0" y="730.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-362</text>
+<text x="962.0" y="730.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">85.38%</text>
+<text x="1012.0" y="730.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="753.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">26</text>
+<text x="828.0" y="753.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-412</text>
+<text x="962.0" y="753.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">83.46%</text>
+<text x="1012.0" y="753.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="776.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">27</text>
+<text x="828.0" y="776.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-186</text>
+<text x="962.0" y="776.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">82.69%</text>
+<text x="1012.0" y="776.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="799.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">28</text>
+<text x="828.0" y="799.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-379</text>
+<text x="962.0" y="799.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">81.92%</text>
+<text x="1012.0" y="799.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="822.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">29</text>
+<text x="828.0" y="822.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-425</text>
+<text x="962.0" y="822.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">81.92%</text>
+<text x="1012.0" y="822.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼1</text>
+<text x="818.0" y="845.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">30</text>
+<text x="828.0" y="845.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-254</text>
+<text x="962.0" y="845.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">80.77%</text>
+<text x="1012.0" y="845.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼6</text>
+<text x="818.0" y="868.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">31</text>
+<text x="828.0" y="868.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-351</text>
+<text x="962.0" y="868.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">75.38%</text>
+<text x="1012.0" y="868.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="891.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">32</text>
+<text x="828.0" y="891.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-154</text>
+<text x="962.0" y="891.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">72.69%</text>
+<text x="1012.0" y="891.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="914.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">33</text>
+<text x="828.0" y="914.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-101</text>
+<text x="962.0" y="914.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">72.31%</text>
+<text x="1012.0" y="914.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="937.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">34</text>
+<text x="828.0" y="937.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-223</text>
+<text x="962.0" y="937.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">70.00%</text>
+<text x="1012.0" y="937.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="960.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">35</text>
+<text x="828.0" y="960.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-256</text>
+<text x="962.0" y="960.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">70.00%</text>
+<text x="1012.0" y="960.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="983.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">36</text>
+<text x="828.0" y="983.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-214</text>
+<text x="962.0" y="983.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">69.62%</text>
+<text x="1012.0" y="983.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="1006.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">37</text>
+<text x="828.0" y="1006.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-404</text>
+<text x="962.0" y="1006.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">60.00%</text>
+<text x="1012.0" y="1006.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="1029.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">38</text>
+<text x="828.0" y="1029.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-042</text>
+<text x="962.0" y="1029.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">59.62%</text>
+<text x="1012.0" y="1029.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="1052.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">39</text>
+<text x="828.0" y="1052.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">MIC</text>
+<text x="962.0" y="1052.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">55.77%</text>
+<text x="1012.0" y="1052.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼2</text>
+<text x="818.0" y="1075.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">40</text>
+<text x="828.0" y="1075.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-417</text>
+<text x="962.0" y="1075.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">55.00%</text>
+<text x="1012.0" y="1075.2" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▲ New</text>
+<text x="818.0" y="1098.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">41</text>
+<text x="828.0" y="1098.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-413</text>
+<text x="962.0" y="1098.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">53.08%</text>
+<text x="1012.0" y="1098.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼3</text>
+<text x="818.0" y="1121.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">42</text>
+<text x="828.0" y="1121.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-158</text>
+<text x="962.0" y="1121.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">48.08%</text>
+<text x="1012.0" y="1121.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼3</text>
+<text x="818.0" y="1144.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">43</text>
+<text x="828.0" y="1144.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-141</text>
+<text x="962.0" y="1144.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">41.92%</text>
+<text x="1012.0" y="1144.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼3</text>
+<text x="818.0" y="1167.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">44</text>
+<text x="828.0" y="1167.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-224</text>
+<text x="962.0" y="1167.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">40.77%</text>
+<text x="1012.0" y="1167.2" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▲ New</text>
+<text x="818.0" y="1190.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">45</text>
+<text x="828.0" y="1190.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">SEAC</text>
+<text x="962.0" y="1190.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">37.69%</text>
+<text x="1012.0" y="1190.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1213.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">46</text>
+<text x="828.0" y="1213.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-035</text>
+<text x="962.0" y="1213.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">36.92%</text>
+<text x="1012.0" y="1213.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1236.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">47</text>
+<text x="828.0" y="1236.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-226</text>
+<text x="962.0" y="1236.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">35.77%</text>
+<text x="1012.0" y="1236.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1259.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">48</text>
+<text x="828.0" y="1259.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-364</text>
+<text x="962.0" y="1259.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">31.54%</text>
+<text x="1012.0" y="1259.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1282.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">49</text>
+<text x="828.0" y="1282.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-384</text>
+<text x="962.0" y="1282.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">14.62%</text>
+<text x="1012.0" y="1282.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1305.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">50</text>
+<text x="828.0" y="1305.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-043</text>
+<text x="962.0" y="1305.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">13.85%</text>
+<text x="1012.0" y="1305.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1328.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">51</text>
+<text x="828.0" y="1328.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-057</text>
+<text x="962.0" y="1328.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">11.54%</text>
+<text x="1012.0" y="1328.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1351.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">52</text>
+<text x="828.0" y="1351.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">QiLin</text>
+<text x="962.0" y="1351.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">9.62%</text>
+<text x="1012.0" y="1351.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1374.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">53</text>
+<text x="828.0" y="1374.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-037</text>
+<text x="962.0" y="1374.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">8.08%</text>
+<text x="1012.0" y="1374.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1397.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">54</text>
+<text x="828.0" y="1397.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-314</text>
+<text x="962.0" y="1397.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">6.54%</text>
+<text x="1012.0" y="1397.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1420.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">54</text>
+<text x="828.0" y="1420.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-200</text>
+<text x="962.0" y="1420.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">6.54%</text>
+<text x="1012.0" y="1420.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1443.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">56</text>
+<text x="828.0" y="1443.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-136</text>
+<text x="962.0" y="1443.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">3.46%</text>
+<text x="1012.0" y="1443.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1466.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">57</text>
+<text x="828.0" y="1466.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">VeenaTech</text>
+<text x="962.0" y="1466.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">0.77%</text>
+<text x="1012.0" y="1466.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+<text x="818.0" y="1489.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="end">58</text>
+<text x="828.0" y="1489.2" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">ECM-327</text>
+<text x="962.0" y="1489.2" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="end">0.00%</text>
+<text x="1012.0" y="1489.2" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" text-anchor="end">▼4</text>
+</svg>

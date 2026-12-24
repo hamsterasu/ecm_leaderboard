@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch the NRP SGEAI Challenge leaderboard, update rank history, and render outputs."""
+"""Fetch the NRP SGEAI Challenge leaderboard, update snapshots, charts, and rendered pages."""
 
 from __future__ import annotations
 
@@ -12,6 +12,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
+from scripts.chart import render_bump_chart_svg
 from scripts.history import build_tracker_data, load_snapshots, save_snapshot_if_changed
 from scripts.render import render_html, render_readme
 from scripts.scraper import LEADERBOARD_URL, fetch_html, parse_leaderboard_html
@@ -33,7 +34,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--offline",
         action="store_true",
-        help="Skip fetching; only rebuild history, HTML, and README from existing snapshots.",
+        help="Skip fetching; only rebuild history, charts, HTML, and README from existing snapshots.",
     )
     parser.add_argument(
         "--root",
@@ -49,11 +50,10 @@ def main() -> int:
     root = args.root.resolve()
     data_dir = root / "data"
     snapshots_dir = data_dir / "snapshots"
+    assets_dir = root / "assets"
     docs_dir = root / "docs"
     docs_data_dir = docs_dir / "data"
-
-    changed = False
-    saved_path: Path | None = None
+    docs_assets_dir = docs_dir / "assets"
 
     if not args.offline:
         if args.html_file is not None:
@@ -80,8 +80,11 @@ def main() -> int:
     history_index, latest_vm = build_tracker_data(snapshots)
 
     data_dir.mkdir(parents=True, exist_ok=True)
+    assets_dir.mkdir(parents=True, exist_ok=True)
     docs_data_dir.mkdir(parents=True, exist_ok=True)
+    docs_assets_dir.mkdir(parents=True, exist_ok=True)
 
+    # Save JSON outputs
     (data_dir / "history.json").write_text(
         json.dumps(history_index, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
@@ -90,15 +93,28 @@ def main() -> int:
     (data_dir / "latest.json").write_text(latest_json_text, encoding="utf-8")
     (docs_data_dir / "latest.json").write_text(latest_json_text, encoding="utf-8")
 
-    html_output = render_html(latest_vm)
-    (docs_dir / "index.html").write_text(html_output, encoding="utf-8")
+    # Generate bump chart SVGs (Top 20 + All Teams) into assets/ and docs/assets/
+    top20_svg = render_bump_chart_svg(
+        latest_vm["bump_chart"],
+        max_rows=20,
+        title="Rank Progression (Top 20)",
+    )
+    all_svg = render_bump_chart_svg(
+        latest_vm["bump_chart"],
+        max_rows=None,
+        title="Rank Progression (All Teams)",
+    )
+    for out_dir in (assets_dir, docs_assets_dir):
+        (out_dir / "rank-progression-top20.svg").write_text(top20_svg, encoding="utf-8")
+        (out_dir / "rank-progression-all.svg").write_text(all_svg, encoding="utf-8")
 
-    readme_output = render_readme(latest_vm)
-    (root / "README.md").write_text(readme_output, encoding="utf-8")
+    # Render HTML and README
+    (docs_dir / "index.html").write_text(render_html(latest_vm), encoding="utf-8")
+    (root / "README.md").write_text(render_readme(latest_vm), encoding="utf-8")
 
     print(
-        f"[rendered] Updated docs/index.html, docs/data/latest.json, data/history.json, "
-        f"data/latest.json, and README.md ({latest_vm['ranked_team_count']} ranked teams)."
+        f"[rendered] Updated bump charts, docs/index.html, docs/data/latest.json, "
+        f"data/history.json, data/latest.json, and README.md ({latest_vm['ranked_team_count']} ranked teams)."
     )
     return 0
 

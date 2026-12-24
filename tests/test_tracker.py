@@ -1,4 +1,4 @@
-"""Unit tests for the SGEAI Challenge live leaderboard tracker."""
+"""Unit tests for the SGEAI Challenge live leaderboard tracker and bump chart."""
 
 from __future__ import annotations
 
@@ -6,8 +6,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from scripts.chart import render_bump_chart_svg
 from scripts.history import (
-    MAX_HISTORY_SLOTS,
+    MAX_SUBMISSION_SLOTS,
     build_tracker_data,
     compute_rank_delta,
     save_snapshot_if_changed,
@@ -144,88 +145,81 @@ class TestTracker(unittest.TestCase):
         self.assertEqual(compute_rank_delta(4, 2, True)["direction"], "down")
         self.assertEqual(compute_rank_delta(4, 2, True)["delta"], -2)
         self.assertEqual(compute_rank_delta(3, 3, True)["direction"], "same")
-        # Unranked -> Ranked is green up arrow (NEW)
         new_d = compute_rank_delta(5, None, True)
         self.assertEqual(new_d["direction"], "up")
         self.assertEqual(new_d["status"], "new")
-        # Ranked -> Unranked is red down arrow (OUT)
         out_d = compute_rank_delta(None, 5, True)
         self.assertEqual(out_d["direction"], "down")
         self.assertEqual(out_d["status"], "dropped_out")
-        # No previous snapshot -> none
         self.assertEqual(compute_rank_delta(1, None, False)["direction"], "none")
 
-    def test_five_history_slots_unranked_and_arrows_in_history(self) -> None:
-        # 7 snapshots so we verify:
-        # - strictly 5 history slots rendered
-        # - arrows appear inside rank history slots (including slot 5 vs snapshot 6!)
-        # - unranked teams are marked Unranked with UP/NEW arrows when entering
+    def test_submission_slots_and_bump_chart_nodes(self) -> None:
         snaps = [
-            _make_snap("2026-12-01", [(1, "ECM-A", "2026-12-01", "80.00%"), (2, "ECM-DROP", "2026-12-01", "50.00%")]),
-            _make_snap("2026-12-05", [(1, "ECM-A", "2026-12-01", "80.00%"), (2, "ECM-B", "2026-12-04", "75.00%")]),
-            _make_snap("2026-12-10", [(1, "ECM-B", "2026-12-09", "90.00%"), (2, "ECM-A", "2026-12-01", "80.00%")]),
-            _make_snap("2026-12-15", [(1, "ECM-B", "2026-12-09", "90.00%"), (2, "ECM-A", "2026-12-01", "80.00%")]),
-            _make_snap("2026-12-20", [(1, "ECM-A", "2026-12-19", "95.00%"), (2, "ECM-B", "2026-12-09", "90.00%")]),
-            _make_snap("2026-12-22", [(1, "ECM-A", "2026-12-19", "95.00%"), (2, "ECM-B", "2026-12-09", "90.00%"), (3, "ECM-NEW", "2026-12-21", "70.00%")]),
-            _make_snap("2026-12-24", [(1, "ECM-B", "2026-12-23", "100.00%"), (2, "ECM-A", "2026-12-19", "95.00%"), (3, "ECM-NEW", "2026-12-21", "70.00%")]),
+            _make_snap("2026-12-14", [(1, "ECM-A", "6 Dec 2026", "100.00%"), (2, "ECM-B", "7 Dec 2026", "90.00%")]),
+            _make_snap("2026-12-24", [(1, "ECM-B", "15 Dec 2026", "100.00%"), (2, "ECM-A", "6 Dec 2026", "100.00%")]),
+            _make_snap(
+                "2026-12-25",
+                [
+                    (1, "ECM-B", "15 Dec 2026", "100.00%"),
+                    (2, "ECM-NEW", "20 Dec 2026", "100.00%"),
+                    (3, "ECM-A", "6 Dec 2026", "100.00%"),
+                ],
+            ),
         ]
 
         _, vm = build_tracker_data(snaps)
-        self.assertEqual(len(vm["history_columns"]), MAX_HISTORY_SLOTS)
-        # Order matches latest snapshot: ECM-B (#1), ECM-A (#2), ECM-NEW (#3)
-        self.assertEqual([t["team_id"] for t in vm["teams"]], ["ECM-B", "ECM-A", "ECM-NEW"])
-        # ECM-DROP is preserved in dropped_teams
-        self.assertEqual([t["team_id"] for t in vm["dropped_teams"]], ["ECM-DROP"])
+        self.assertEqual(len(vm["submission_columns"]), MAX_SUBMISSION_SLOTS)
+        self.assertEqual([t["team_id"] for t in vm["teams"]], ["ECM-B", "ECM-NEW", "ECM-A"])
 
-        ecm_b = vm["teams"][0]
-        self.assertEqual(len(ecm_b["history_slots"]), 5)
-        # Current (2026-12-24): #1 vs prev distinct state #2 (2026-12-20) => green up 1
-        self.assertEqual(ecm_b["delta"]["direction"], "up")
-        self.assertEqual(ecm_b["delta"]["delta"], 1)
-        # Slot 1 (2026-12-20, collapsed with unchanged 2026-12-22): #2 vs #1 => red down 1
-        self.assertEqual(ecm_b["history_slots"][0]["updated_date"], "2026-12-20")
-        self.assertEqual(ecm_b["history_slots"][0]["delta"]["direction"], "down")
-        self.assertEqual(ecm_b["history_slots"][0]["delta"]["delta"], -1)
-        # Slot 2 (2026-12-10, collapsed with unchanged 2026-12-15): #1 vs #2 => green up 1
-        self.assertEqual(ecm_b["history_slots"][1]["updated_date"], "2026-12-10")
-        self.assertEqual(ecm_b["history_slots"][1]["delta"]["direction"], "up")
-        # Slot 3 (2026-12-05): Unranked (2026-12-01) -> #2 => green New!
-        self.assertEqual(ecm_b["history_slots"][2]["updated_date"], "2026-12-05")
-        self.assertEqual(ecm_b["history_slots"][2]["delta"]["direction"], "up")
-        self.assertEqual(ecm_b["history_slots"][2]["delta"]["status"], "new")
-        # Slot 4 (2026-12-01): Unranked initial state
-        self.assertEqual(ecm_b["history_slots"][3]["status"], "unranked")
-        # Slot 5: empty placeholder
-        self.assertEqual(ecm_b["history_slots"][4]["status"], "placeholder")
-
-        ecm_new = vm["teams"][2]
-        # ECM-NEW entered on 2026-12-22 at #3 and stayed #3 on 2026-12-24;
-        # its prior state is Unranked (most recent unranked date 2026-12-20)
-        self.assertEqual(ecm_new["history_slots"][0]["status"], "unranked")
-        self.assertEqual(ecm_new["history_slots"][0]["updated_date"], "2026-12-20")
+        # Deltas compare strictly against the last leaderboard update (2026-12-24 -> 2026-12-25)
+        ecm_b, ecm_new, ecm_a = vm["teams"]
+        self.assertEqual(ecm_b["delta"]["direction"], "same")
         self.assertEqual(ecm_new["delta"]["direction"], "up")
         self.assertEqual(ecm_new["delta"]["status"], "new")
+        self.assertEqual(ecm_a["delta"]["direction"], "down")
+        self.assertEqual(ecm_a["delta"]["delta"], -1)
 
-        # Verify rendered HTML and README formatting requirements
+        # 5 Submission columns contain chronological submission dates only
+        self.assertEqual(len(ecm_b["submission_slots"]), 5)
+        self.assertEqual(ecm_b["submission_slots"][0]["submission_display"], "7 Dec 2026")
+        self.assertEqual(ecm_b["submission_slots"][1]["submission_display"], "15 Dec 2026")
+        self.assertTrue(ecm_b["submission_slots"][1]["is_latest"])
+        self.assertEqual(ecm_b["submission_slots"][2]["status"], "empty")
+
+        # Bump chart series flags is_new_submission=True ONLY on entry or new submission
+        bc_map = {t["team_id"]: t for t in vm["bump_chart"]["teams"]}
+        # ECM-B: new on Dec 14, new on Dec 24, NOT new on Dec 25
+        self.assertEqual([p["is_new_submission"] for p in bc_map["ECM-B"]["points"]], [True, True, False])
+        # ECM-A: new on Dec 14, NOT new on Dec 24, NOT new on Dec 25
+        self.assertEqual([p["is_new_submission"] for p in bc_map["ECM-A"]["points"]], [True, False, False])
+        # ECM-NEW: entered on Dec 25 => 1 point with is_new_submission=True
+        self.assertEqual([p["is_new_submission"] for p in bc_map["ECM-NEW"]["points"]], [True])
+
+        # SVG bump chart renders continuous curves and submission nodes
+        svg = render_bump_chart_svg(vm["bump_chart"], max_rows=20, title="Rank Progression (Top 20)")
+        self.assertIn("<svg", svg)
+        self.assertIn("Rank Progression (Top 20)", svg)
+        self.assertIn("14 Dec", svg)
+        self.assertIn("25 Dec", svg)
+        self.assertIn("ECM-B", svg)
+        self.assertIn("ECM-NEW", svg)
+        # 4 total new submissions across the 3 teams -> 4 white-stroked data nodes (+ 1 in legend = 5)
+        self.assertEqual(svg.count('stroke="#ffffff" stroke-width="2"'), 5)
+
+        # HTML and README match new 5-submission-date table + bump chart layout
         html_out = render_html(vm)
-        self.assertIn("rk-up", html_out)
-        self.assertIn("rk-down", html_out)
-        self.assertIn("Unranked", html_out)
-        self.assertIn("Rank History 5", html_out)
-        self.assertIn("Submitted on:", html_out)
-        self.assertIn("Updated on:", html_out)
-        self.assertNotIn("(Placeholder)", html_out)
+        self.assertIn("Submission 1", html_out)
+        self.assertIn("Submission 5", html_out)
+        self.assertIn("rank-progression-top20.svg", html_out)
+        self.assertNotIn("Rank History 1", html_out)
 
         md_out = render_readme(vm)
-        self.assertIn("assets/arrow-up.svg", md_out)
-        self.assertIn("assets/arrow-down.svg", md_out)
-        self.assertIn("&nbsp;(![", md_out)
-        self.assertIn("`Unranked`", md_out)
-        self.assertIn("| Latest Rank | Team | Rank History 1 | Rank History 2 | Rank History 3 | Rank History 4 | Rank History 5 |", md_out)
-        self.assertIn("<sub>Submitted on:", md_out)
-        self.assertNotIn("(Placeholder)", md_out)
+        self.assertIn("![Rank Progression (Top 20)](assets/rank-progression-top20.svg)", md_out)
+        self.assertIn("![Rank Progression (All Teams)](assets/rank-progression-all.svg)", md_out)
+        self.assertIn("| Latest Rank | Team | Submission 1 | Submission 2 | Submission 3 | Submission 4 | Submission 5 |", md_out)
+        self.assertNotIn("Rank History 1", md_out)
+        self.assertNotIn("Updated on:", md_out)
         self.assertNotIn("Quick Setup", md_out)
-        self.assertNotIn("Interactive Web Table", md_out)
 
     def test_snapshot_deduplication_and_intraday_updates(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -236,13 +230,11 @@ class TestTracker(unittest.TestCase):
             self.assertEqual(p1.name, "2026-12-24.json")
             self.assertEqual(len(all1), 1)
 
-            # Identical content => no new snapshot
             changed2, p2, all2 = save_snapshot_if_changed(sdir, snap1)
             self.assertFalse(changed2)
             self.assertIsNone(p2)
             self.assertEqual(len(all2), 1)
 
-            # Same date, updated standings => 2026-12-24_2.json
             snap2 = _make_snap("2026-12-24", [(1, "ECM-A", "2026-12-24", "100.00%")])
             changed3, p3, all3 = save_snapshot_if_changed(sdir, snap2)
             self.assertTrue(changed3)
