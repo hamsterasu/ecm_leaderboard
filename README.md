@@ -7,7 +7,7 @@ Automated live tracker for the official NRP simulation leaderboard: **https://nr
 - **Ranked Teams:** `54` (![▲](assets/arrow-up.svg) **2** improved · ![▲](assets/arrow-up.svg) **28** newly ranked · ![▼](assets/arrow-down.svg) **23** dropped · **1** unchanged)
 - **Snapshots Recorded:** `2`
 
-> **Interactive Web Table:** Enable **GitHub Pages** (`Settings → Pages → Deploy from a branch → main / /docs`) to view the full NRP-styled interactive tracker at `https://<your-username>.github.io/<repo-name>/` with search, filters, color-coded subtask bars, and history mode switching.
+> **Interactive Web Table:** Enable **GitHub Pages** (`Settings → Pages → Source: GitHub Actions`) to view the full NRP-styled interactive tracker at `https://<your-username>.github.io/<repo-name>/` with search, filters, color-coded subtask bars, and history mode switching.
 
 ## Legend
 
@@ -86,8 +86,8 @@ Automated live tracker for the official NRP simulation leaderboard: **https://nr
 
 1. **Push this repository to GitHub** (default branch `main`).
 2. **Enable GitHub Actions write permissions** (if not enabled by default): `Settings → Actions → General → Workflow permissions → Read and write permissions` (the workflow also declares `contents: write`).
-3. **Enable GitHub Pages** for the styled live web table: `Settings → Pages → Source: Deploy from a branch → Branch: main, Folder: /docs → Save`.
-4. **Automatic & Manual Updates:** `.github/workflows/update-leaderboard.yml` automatically checks the NRP leaderboard every 4 hours and commits any new snapshot + regenerated `docs/index.html` and `README.md`. You can also trigger an immediate refresh under **Actions → Update SGEAI Leaderboard → Run workflow**.
+3. **Enable GitHub Pages** for the styled live web table: `Settings → Pages → Source: GitHub Actions`.
+4. **Automatic & Manual Updates:** `.github/workflows/update-leaderboard.yml` automatically checks the NRP leaderboard every 4 hours, commits any new snapshot + regenerated `docs/index.html` and `README.md`, and directly deploys the updated live site to GitHub Pages in the same run. You can also trigger an immediate refresh under **Actions → Update SGEAI Leaderboard → Run workflow**.
 
 ## Local Usage
 
