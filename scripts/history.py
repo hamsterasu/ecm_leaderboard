@@ -1,4 +1,4 @@
-"""Snapshot storage, deduplication, and 5-column rank history computation."""
+"""Snapshot storage, deduplication, and per-team 5-column rank history computation."""
 
 from __future__ import annotations
 
@@ -130,7 +130,7 @@ def compute_rank_delta(
             "delta": None,
             "status": "initial",
             "label": "",
-            "tooltip": "Earliest recorded snapshot",
+            "tooltip": "Earliest recorded state",
         }
 
     if current_rank is not None and prev_rank is None:
@@ -138,7 +138,7 @@ def compute_rank_delta(
             "direction": "up",
             "delta": None,
             "status": "new",
-            "label": "NEW",
+            "label": "New",
             "tooltip": f"Newly ranked at #{current_rank} (previously unranked)",
         }
 
@@ -147,7 +147,7 @@ def compute_rank_delta(
             "direction": "down",
             "delta": None,
             "status": "dropped_out",
-            "label": "OUT",
+            "label": "Out",
             "tooltip": f"Unranked (previously #{prev_rank})",
         }
 
@@ -184,7 +184,7 @@ def compute_rank_delta(
         "delta": 0,
         "status": "unchanged",
         "label": "0",
-        "tooltip": f"No change (remained #{current_rank})",
+        "tooltip": f"No rank change (remained #{current_rank})",
     }
 
 
@@ -199,208 +199,204 @@ def _team_submission_key(entry: dict[str, Any] | None) -> tuple[Any, ...]:
     )
 
 
+def _team_state_key(entry: dict[str, Any] | None) -> tuple[Any, ...]:
+    """Key representing a team's distinct rank/submission state on a leaderboard update."""
+    if entry is None:
+        return ("unranked",)
+    return (
+        "ranked",
+        entry.get("rank"),
+        entry.get("submission_datetime") or "",
+        entry.get("score_display") or "",
+        entry.get("points"),
+    )
+
+
+def _make_placeholder_slot(slot_num: int) -> dict[str, Any]:
+    return {
+        "slot": slot_num,
+        "status": "placeholder",
+        "rank": None,
+        "delta": compute_rank_delta(None, None, False),
+        "submission_datetime": None,
+        "submission_display": None,
+        "updated_date": None,
+        "updated_short": None,
+        "score_display": None,
+        "points": None,
+        "submission_changed": False,
+    }
+
+
 def build_tracker_data(snapshots: list[dict[str, Any]]) -> tuple[dict[str, Any], dict[str, Any]]:
-    """Build (history_index, latest_viewmodel) from chronologically sorted snapshots."""
+    """Build (history_index, latest_viewmodel) from chronologically sorted snapshots.
+
+    Each team maintains its own per-team rank history (up to 5 slots) capturing
+    distinct previous rank/submission states (including prior 'Unranked' states),
+    so different teams can naturally have different update dates in Rank History N.
+    """
     if not snapshots:
         raise ValueError("Cannot build tracker data without at least one snapshot.")
 
     latest_snap = snapshots[-1]
-    prev_snaps_all = snapshots[:-1]  # chronological: oldest -> most recent prior
-    # Index team lookups per snapshot
     snap_team_maps: list[dict[str, dict[str, Any]]] = [
         {t["team_id"]: t for t in s.get("teams", [])}
         for s in snapshots
     ]
 
-    # Metadata for the 5 previous rank history columns (Prev 1 = most recent prior)
-    prev_indices_desc = list(range(len(snapshots) - 2, -1, -1))[:MAX_HISTORY_SLOTS]
-    history_columns: list[dict[str, Any]] = []
-    for slot_idx in range(MAX_HISTORY_SLOTS):
-        if slot_idx < len(prev_indices_desc):
-            snap_idx = prev_indices_desc[slot_idx]
-            snap = snapshots[snap_idx]
-            history_columns.append(
-                {
-                    "slot": slot_idx + 1,
-                    "status": "populated",
-                    "snapshot_id": snap["snapshot_id"],
-                    "updated_date": snap["updated_date"],
-                    "updated_display": snap.get("updated_display") or snap["updated_date"],
-                    "updated_short": _short_date(snap["updated_date"], snap.get("updated_display", "")),
-                    "source": snap.get("source", "live"),
-                    "team_count": len(snap.get("teams", [])),
-                }
-            )
+    history_columns = [{"slot": i + 1} for i in range(MAX_HISTORY_SLOTS)]
+
+    def build_team_states(team_id: str) -> list[dict[str, Any]]:
+        """Compress a team's chronological snapshots into distinct state transitions."""
+        states: list[dict[str, Any]] = []
+        for idx, snap in enumerate(snapshots):
+            entry = snap_team_maps[idx].get(team_id)
+            state_key = _team_state_key(entry)
+            updated_short = _short_date(snap["updated_date"], snap.get("updated_display", ""))
+
+            if states and states[-1]["_state_key"] == state_key:
+                # For consecutive unranked states, keep the most recent unranked date
+                # so the date shown right before entry is the closest preceding update.
+                # For the latest snapshot on a ranked state, update latest_updated_*
+                # while preserving first_updated_* for historical entries.
+                states[-1]["last_snapshot_id"] = snap["snapshot_id"]
+                states[-1]["last_updated_date"] = snap["updated_date"]
+                states[-1]["last_updated_short"] = updated_short
+                if entry is None:
+                    states[-1]["snapshot_id"] = snap["snapshot_id"]
+                    states[-1]["updated_date"] = snap["updated_date"]
+                    states[-1]["updated_short"] = updated_short
+                continue
+
+            if entry is not None:
+                states.append(
+                    {
+                        "_state_key": state_key,
+                        "_sub_key": _team_submission_key(entry),
+                        "status": "ranked",
+                        "snapshot_id": snap["snapshot_id"],
+                        "last_snapshot_id": snap["snapshot_id"],
+                        "rank": entry["rank"],
+                        "submission_datetime": entry.get("submission_datetime") or "",
+                        "submission_display": entry.get("submission_display") or "",
+                        "updated_date": snap["updated_date"],
+                        "updated_short": updated_short,
+                        "last_updated_date": snap["updated_date"],
+                        "last_updated_short": updated_short,
+                        "score_display": entry.get("score_display") or "",
+                        "points": entry.get("points"),
+                    }
+                )
+            else:
+                states.append(
+                    {
+                        "_state_key": state_key,
+                        "_sub_key": ("unranked",),
+                        "status": "unranked",
+                        "snapshot_id": snap["snapshot_id"],
+                        "last_snapshot_id": snap["snapshot_id"],
+                        "rank": None,
+                        "submission_datetime": None,
+                        "submission_display": "None",
+                        "updated_date": snap["updated_date"],
+                        "updated_short": updated_short,
+                        "last_updated_date": snap["updated_date"],
+                        "last_updated_short": updated_short,
+                        "score_display": None,
+                        "points": None,
+                    }
+                )
+
+        # Compute chained deltas across states (each state vs the immediately prior state)
+        for i, st in enumerate(states):
+            if i == 0:
+                st["delta"] = compute_rank_delta(st["rank"], None, False)
+                st["submission_changed"] = False
+            else:
+                prev_st = states[i - 1]
+                st["delta"] = compute_rank_delta(st["rank"], prev_st["rank"], True)
+                st["submission_changed"] = st["_sub_key"] != prev_st["_sub_key"]
+
+        return states
+
+    def build_team_history_slots(
+        team_id: str,
+    ) -> tuple[dict[str, Any], bool, list[dict[str, Any]], list[dict[str, Any]]]:
+        """Return (latest_delta, submission_changed, rank_history_slots, submission_history_slots)."""
+        states = build_team_states(team_id)
+        latest_state = states[-1]
+
+        # If multiple snapshots exist but the team never changed state at all, mark delta as unchanged
+        if len(states) == 1 and len(snapshots) > 1 and latest_state["rank"] is not None:
+            latest_delta = compute_rank_delta(latest_state["rank"], latest_state["rank"], True)
+            latest_sub_changed = False
         else:
-            history_columns.append(
-                {
-                    "slot": slot_idx + 1,
-                    "status": "placeholder",
-                    "snapshot_id": None,
-                    "updated_date": None,
-                    "updated_display": None,
-                    "updated_short": None,
-                    "source": None,
-                    "team_count": 0,
-                }
-            )
+            latest_delta = latest_state["delta"]
+            latest_sub_changed = latest_state["submission_changed"]
 
-    def build_team_history_slots(team_id: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-        """Build 5 update-aligned history slots AND up to 5 distinct-submission history slots."""
-        # 1. Update-aligned 5 slots (Prev 1 = most recent prior snapshot .. Prev 5)
-        slots: list[dict[str, Any]] = []
-        for slot_idx in range(MAX_HISTORY_SLOTS):
-            if slot_idx >= len(prev_indices_desc):
-                slots.append(
-                    {
-                        "slot": slot_idx + 1,
-                        "status": "placeholder",
-                        "rank": None,
-                        "delta": compute_rank_delta(None, None, False),
-                        "submission_datetime": None,
-                        "submission_display": None,
-                        "updated_date": None,
-                        "updated_short": None,
-                        "score_display": None,
-                        "points": None,
-                        "submission_changed": False,
-                    }
-                )
-                continue
-
-            snap_idx = prev_indices_desc[slot_idx]
-            snap = snapshots[snap_idx]
-            entry = snap_team_maps[snap_idx].get(team_id)
-            has_older = snap_idx > 0
-            older_entry = snap_team_maps[snap_idx - 1].get(team_id) if has_older else None
-
-            cur_rank = entry["rank"] if entry else None
-            old_rank = older_entry["rank"] if older_entry else None
-            delta = compute_rank_delta(cur_rank, old_rank, has_older)
-
-            sub_changed = False
-            if entry is not None and has_older:
-                sub_changed = _team_submission_key(entry) != _team_submission_key(older_entry)
-
-            if entry is not None:
-                slots.append(
-                    {
-                        "slot": slot_idx + 1,
-                        "status": "ranked",
-                        "snapshot_id": snap["snapshot_id"],
-                        "rank": entry["rank"],
-                        "delta": delta,
-                        "submission_datetime": entry.get("submission_datetime") or "",
-                        "submission_display": entry.get("submission_display") or "",
-                        "updated_date": snap["updated_date"],
-                        "updated_short": _short_date(snap["updated_date"], snap.get("updated_display", "")),
-                        "score_display": entry.get("score_display") or "",
-                        "points": entry.get("points"),
-                        "submission_changed": sub_changed,
-                    }
-                )
-            else:
-                slots.append(
-                    {
-                        "slot": slot_idx + 1,
-                        "status": "unranked",
-                        "snapshot_id": snap["snapshot_id"],
-                        "rank": None,
-                        "delta": delta,
-                        "submission_datetime": None,
-                        "submission_display": "No submission",
-                        "updated_date": snap["updated_date"],
-                        "updated_short": _short_date(snap["updated_date"], snap.get("updated_display", "")),
-                        "score_display": None,
-                        "points": None,
-                        "submission_changed": False,
-                    }
-                )
-
-        # 2. Distinct-submission history (prior snapshots where the team had a distinct submission or unranked state)
-        latest_entry = snap_team_maps[-1].get(team_id)
-        latest_sub_key = _team_submission_key(latest_entry)
-        distinct_records: list[dict[str, Any]] = []
-        seen_keys: set[tuple[Any, ...]] = {latest_sub_key}
-        for snap_idx in range(len(snapshots) - 2, -1, -1):
-            snap = snapshots[snap_idx]
-            entry = snap_team_maps[snap_idx].get(team_id)
-            key = _team_submission_key(entry)
-            if key in seen_keys:
-                continue
-            seen_keys.add(key)
-            has_older = snap_idx > 0
-            older_entry = snap_team_maps[snap_idx - 1].get(team_id) if has_older else None
-            delta = compute_rank_delta(
-                entry["rank"] if entry else None,
-                older_entry["rank"] if older_entry else None,
-                has_older,
-            )
-            if entry is not None:
-                distinct_records.append(
-                    {
-                        "status": "ranked",
-                        "snapshot_id": snap["snapshot_id"],
-                        "rank": entry["rank"],
-                        "delta": delta,
-                        "submission_datetime": entry.get("submission_datetime") or "",
-                        "submission_display": entry.get("submission_display") or "",
-                        "updated_date": snap["updated_date"],
-                        "updated_short": _short_date(snap["updated_date"], snap.get("updated_display", "")),
-                        "score_display": entry.get("score_display") or "",
-                        "points": entry.get("points"),
-                        "submission_changed": True,
-                    }
-                )
-            else:
-                distinct_records.append(
-                    {
-                        "status": "unranked",
-                        "snapshot_id": snap["snapshot_id"],
-                        "rank": None,
-                        "delta": delta,
-                        "submission_datetime": None,
-                        "submission_display": "No submission",
-                        "updated_date": snap["updated_date"],
-                        "updated_short": _short_date(snap["updated_date"], snap.get("updated_display", "")),
-                        "score_display": None,
-                        "points": None,
-                        "submission_changed": False,
-                    }
-                )
-            if len(distinct_records) >= MAX_HISTORY_SLOTS:
-                break
-
-        sub_slots: list[dict[str, Any]] = []
+        # 1. Per-team previous rank states (Rank History 1 = most recent prior state .. Rank History 5)
+        prior_states_desc = list(reversed(states[:-1]))[:MAX_HISTORY_SLOTS]
+        history_slots: list[dict[str, Any]] = []
         for idx in range(MAX_HISTORY_SLOTS):
-            if idx < len(distinct_records):
-                rec = dict(distinct_records[idx])
-                rec["slot"] = idx + 1
-                sub_slots.append(rec)
-            else:
-                sub_slots.append(
+            if idx < len(prior_states_desc):
+                st = prior_states_desc[idx]
+                history_slots.append(
                     {
                         "slot": idx + 1,
-                        "status": "placeholder",
-                        "rank": None,
-                        "delta": compute_rank_delta(None, None, False),
-                        "submission_datetime": None,
-                        "submission_display": None,
-                        "updated_date": None,
-                        "updated_short": None,
-                        "score_display": None,
-                        "points": None,
-                        "submission_changed": False,
+                        "status": st["status"],
+                        "snapshot_id": st["snapshot_id"],
+                        "rank": st["rank"],
+                        "delta": st["delta"],
+                        "submission_datetime": st["submission_datetime"],
+                        "submission_display": st["submission_display"],
+                        "updated_date": st["updated_date"],
+                        "updated_short": st["updated_short"],
+                        "score_display": st["score_display"],
+                        "points": st["points"],
+                        "submission_changed": st["submission_changed"],
                     }
                 )
+            else:
+                history_slots.append(_make_placeholder_slot(idx + 1))
 
-        return slots, sub_slots
+        # 2. Per-team distinct-submission history (prior states where submission/score differed)
+        distinct_subs: list[dict[str, Any]] = []
+        seen_sub_keys: set[tuple[Any, ...]] = {latest_state["_sub_key"]}
+        for st in reversed(states[:-1]):
+            if st["_sub_key"] in seen_sub_keys:
+                continue
+            seen_sub_keys.add(st["_sub_key"])
+            distinct_subs.append(
+                {
+                    "status": st["status"],
+                    "snapshot_id": st["snapshot_id"],
+                    "rank": st["rank"],
+                    "delta": st["delta"],
+                    "submission_datetime": st["submission_datetime"],
+                    "submission_display": st["submission_display"],
+                    "updated_date": st["updated_date"],
+                    "updated_short": st["updated_short"],
+                    "score_display": st["score_display"],
+                    "points": st["points"],
+                    "submission_changed": True,
+                }
+            )
+            if len(distinct_subs) >= MAX_HISTORY_SLOTS:
+                break
+
+        submission_slots: list[dict[str, Any]] = []
+        for idx in range(MAX_HISTORY_SLOTS):
+            if idx < len(distinct_subs):
+                rec = dict(distinct_subs[idx])
+                rec["slot"] = idx + 1
+                submission_slots.append(rec)
+            else:
+                submission_slots.append(_make_placeholder_slot(idx + 1))
+
+        return latest_delta, latest_sub_changed, history_slots, submission_slots
 
     # Assemble ranked teams in exact latest leaderboard order
-    has_prev = len(prev_snaps_all) > 0
-    prev_latest_map = snap_team_maps[-2] if has_prev else {}
     latest_updated_short = _short_date(latest_snap["updated_date"], latest_snap.get("updated_display", ""))
-
     ranked_rows: list[dict[str, Any]] = []
     latest_ids: set[str] = set()
     stats = {"improved": 0, "declined": 0, "unchanged": 0, "newly_ranked": 0, "new_submissions": 0}
@@ -408,9 +404,7 @@ def build_tracker_data(snapshots: list[dict[str, Any]]) -> tuple[dict[str, Any],
     for team in latest_snap.get("teams", []):
         tid = team["team_id"]
         latest_ids.add(tid)
-        prev_entry = prev_latest_map.get(tid)
-        delta = compute_rank_delta(team["rank"], prev_entry["rank"] if prev_entry else None, has_prev)
-        sub_changed = has_prev and (_team_submission_key(team) != _team_submission_key(prev_entry))
+        delta, sub_changed, history_slots, submission_slots = build_team_history_slots(tid)
 
         if delta["status"] == "improved":
             stats["improved"] += 1
@@ -420,10 +414,9 @@ def build_tracker_data(snapshots: list[dict[str, Any]]) -> tuple[dict[str, Any],
             stats["unchanged"] += 1
         elif delta["status"] == "new":
             stats["newly_ranked"] += 1
-        if sub_changed and prev_entry is not None:
+        if sub_changed and delta["status"] != "new":
             stats["new_submissions"] += 1
 
-        history_slots, submission_slots = build_team_history_slots(tid)
         row = dict(team)
         row["updated_date"] = latest_snap["updated_date"]
         row["updated_short"] = latest_updated_short
@@ -433,7 +426,7 @@ def build_tracker_data(snapshots: list[dict[str, Any]]) -> tuple[dict[str, Any],
         row["submission_slots"] = submission_slots
         ranked_rows.append(row)
 
-    # Check for any teams ranked in earlier snapshots that are no longer on the latest leaderboard
+    # Preserve any teams ranked in earlier snapshots that are absent from the latest leaderboard
     dropped_rows: list[dict[str, Any]] = []
     seen_dropped: set[str] = set()
     for snap_idx in range(len(snapshots) - 2, -1, -1):
@@ -442,9 +435,7 @@ def build_tracker_data(snapshots: list[dict[str, Any]]) -> tuple[dict[str, Any],
             if tid in latest_ids or tid in seen_dropped:
                 continue
             seen_dropped.add(tid)
-            prev_entry = prev_latest_map.get(tid)
-            delta = compute_rank_delta(None, prev_entry["rank"] if prev_entry else None, has_prev)
-            history_slots, submission_slots = build_team_history_slots(tid)
+            delta, _, history_slots, submission_slots = build_team_history_slots(tid)
             dropped_rows.append(
                 {
                     "rank": None,
@@ -452,7 +443,7 @@ def build_tracker_data(snapshots: list[dict[str, Any]]) -> tuple[dict[str, Any],
                     "team_name": team.get("team_name"),
                     "is_top_tier": False,
                     "submission_datetime": None,
-                    "submission_display": "Currently unranked",
+                    "submission_display": "None",
                     "updated_date": latest_snap["updated_date"],
                     "updated_short": latest_updated_short,
                     "score_pct": None,
@@ -470,7 +461,7 @@ def build_tracker_data(snapshots: list[dict[str, Any]]) -> tuple[dict[str, Any],
                 }
             )
 
-    # Build consolidated history.json (compact per-team timeline across all snapshots)
+    # Consolidated history.json (compact per-team timeline across all snapshots)
     all_team_ids = [r["team_id"] for r in ranked_rows] + [r["team_id"] for r in dropped_rows]
     team_timelines: dict[str, list[dict[str, Any]]] = {}
     for tid in all_team_ids:

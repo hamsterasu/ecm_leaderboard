@@ -357,14 +357,15 @@ body {
 
 .lb-matrix {
   width: 100%;
-  min-width: 1960px;
+  min-width: 2140px;
   border-collapse: collapse;
   table-layout: fixed;
   font-variant-numeric: tabular-nums;
 }
 
-.lb-matrix .c-team { width: 248px; }
-.lb-matrix .c-hist { width: 152px; }
+.lb-matrix .c-rank { width: 176px; }
+.lb-matrix .c-team { width: 152px; }
+.lb-matrix .c-hist { width: 174px; }
 .lb-matrix .c-score { width: 112px; }
 .lb-matrix .c-time { width: 120px; }
 .lb-matrix .c-s { width: 92px; }
@@ -382,6 +383,7 @@ body {
   color: #fff;
 }
 
+.lb-matrix thead th.lb-rank-h,
 .lb-matrix thead th.lb-team-h,
 .lb-matrix thead th.lb-score-h,
 .lb-matrix thead th.lb-time-h {
@@ -394,6 +396,7 @@ body {
 .lb-matrix thead th.lb-hist-h {
   background: var(--hist-hdr);
   border-left: 1px solid rgba(255, 255, 255, 0.22);
+  vertical-align: bottom;
 }
 
 .lb-matrix thead th.lb-hist-h.alt {
@@ -456,22 +459,36 @@ body {
   font-size: 0.72rem;
 }
 
-/* Sticky Team column */
+/* Sticky Latest Rank & Team columns */
+.lb-rank-h,
+.lb-rank-col {
+  position: sticky;
+  left: 0;
+  z-index: 3;
+}
+
 .lb-team-h,
 .lb-team {
   position: sticky;
-  left: 0;
+  left: 176px;
   z-index: 3;
   box-shadow: 2px 0 6px rgba(0, 0, 0, 0.06);
 }
 
+.lb-rank-h,
 .lb-team-h {
   z-index: 4;
 }
 
+.lb-rank-col {
+  background: #fff;
+  padding: 14px 10px 14px 14px;
+}
+
 .lb-team {
   background: #fff;
-  padding: 14px 12px 14px 14px;
+  padding: 14px 12px;
+  border-left: 1px solid var(--line);
 }
 
 .lb-matrix tbody tr > * {
@@ -487,7 +504,8 @@ body {
   background-color: #f6f8f8;
 }
 
-.lb-matrix tbody tr:hover > th.lb-team {
+.lb-matrix tbody tr:hover > th.lb-rank-col,
+.lb-matrix tbody tr:hover > td.lb-team {
   background-color: #f6f8f8;
 }
 
@@ -499,66 +517,59 @@ body {
   background-color: #eef3f6;
 }
 
-/* Team & current rank cell */
-.lb-team-inner {
+/* Latest rank cell */
+.lb-rank-line {
   display: flex;
-  gap: 10px;
-  align-items: flex-start;
-}
-
-.lb-rank-box {
-  flex: 0 0 58px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 4px;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 6px;
+  white-space: nowrap;
 }
 
 .lb-rank {
   color: var(--ink);
-  font-size: 1.55rem;
+  font-size: 1.3rem;
   font-weight: 800;
   line-height: 1;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
 }
 
 .lb-rest .lb-rank {
   color: var(--muted);
-  font-size: 1.25rem;
+  font-size: 1.15rem;
 }
 
 .lb-who {
   min-width: 0;
-  flex: 1;
 }
 
 .lb-who strong {
   display: block;
   color: var(--ink);
-  font-size: 1.02rem;
+  font-size: 0.98rem;
   line-height: 1.25;
   overflow-wrap: anywhere;
 }
 
 .lb-who .team-id-sub {
   display: inline-block;
-  margin-top: 2px;
+  margin-top: 3px;
   padding: 1px 6px;
   border-radius: 4px;
   background: var(--pale);
   border: 1px solid var(--line);
   color: var(--muted);
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 700;
 }
 
 .lb-dates {
-  margin-top: 5px;
+  margin-top: 6px;
   display: flex;
   flex-direction: column;
   gap: 2px;
-  font-size: 0.74rem;
-  line-height: 1.3;
+  font-size: 0.67rem;
+  line-height: 1.28;
   color: var(--muted);
 }
 
@@ -578,7 +589,7 @@ body {
   border-radius: 4px;
   background: #dbeafe;
   color: #1d4ed8;
-  font-size: 0.66rem;
+  font-size: 0.64rem;
   font-weight: 800;
   vertical-align: middle;
 }
@@ -587,8 +598,8 @@ body {
 .lb-hist {
   padding: 13px 10px;
   border-left: 1px solid var(--line);
-  font-size: 0.76rem;
-  line-height: 1.35;
+  font-size: 0.74rem;
+  line-height: 1.3;
 }
 
 .lb-hist.alt {
@@ -597,25 +608,18 @@ body {
 
 .hist-top {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 5px;
+  white-space: nowrap;
   margin-bottom: 5px;
 }
 
 .hist-rank {
-  font-size: 1.02rem;
+  font-size: 0.98rem;
   font-weight: 800;
   color: var(--ink);
   line-height: 1;
-}
-
-.hist-score {
-  display: inline-block;
-  margin-bottom: 4px;
-  font-size: 0.74rem;
-  font-weight: 700;
-  color: var(--red);
 }
 
 .hist-meta {
@@ -623,7 +627,8 @@ body {
   flex-direction: column;
   gap: 2px;
   color: var(--muted);
-  font-size: 0.72rem;
+  font-size: 0.67rem;
+  line-height: 1.28;
 }
 
 .hist-meta b {
@@ -864,7 +869,14 @@ b.lv-zero { color: #7d8480; font-weight: 400; }
   .container {
     padding: 0 14px;
   }
+  .lb-matrix .c-rank {
+    width: 158px;
+  }
   .lb-matrix .c-team {
-    width: 210px;
+    width: 130px;
+  }
+  .lb-team-h,
+  .lb-team {
+    left: 158px;
   }
 }

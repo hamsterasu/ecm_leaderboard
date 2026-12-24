@@ -7,7 +7,6 @@
   if (!tbody) return;
 
   let activeFilter = "all";
-  let activeMode = "updates"; // "updates" | "submissions"
   let latestData = null;
 
   const UP_SVG =
@@ -29,42 +28,42 @@
     if (delta.direction === "up") {
       const extra = delta.status === "new" ? " rk-new" : "";
       const txt = delta.status === "new" ? "New" : escapeHtml(delta.label);
-      return `<span class="rk-delta rk-up${extra}" title="${tip}">${UP_SVG}<span>${txt}</span></span>`;
+      return `<span class="rk-delta rk-up${extra}" title="${tip}">(${UP_SVG}<span>${txt}</span>)</span>`;
     }
     if (delta.direction === "down") {
       const txt = delta.status === "dropped_out" ? "Out" : escapeHtml(delta.label);
-      return `<span class="rk-delta rk-down" title="${tip}">${DOWN_SVG}<span>${txt}</span></span>`;
+      return `<span class="rk-delta rk-down" title="${tip}">(${DOWN_SVG}<span>${txt}</span>)</span>`;
     }
     if (delta.direction === "same") {
-      return `<span class="rk-delta rk-same" title="${tip}">–</span>`;
+      return `<span class="rk-delta rk-same" title="${tip}">(–)</span>`;
     }
     return "";
   }
 
   function renderHistoryCellHtml(slot) {
     if (!slot || slot.status === "placeholder") {
-      return `<div class="hist-placeholder"><strong>—</strong><span>Slot ${slot ? slot.slot : ""} of 5</span></div>`;
+      return '<div class="hist-placeholder"><strong>—</strong></div>';
     }
     if (slot.status === "unranked") {
       const deltaHtml = renderDeltaBadge(slot.delta);
       return [
         `<div class="hist-top"><span class="hist-unranked-pill">Unranked</span>${deltaHtml}</div>`,
         `<div class="hist-meta">`,
-        `<span>Sub: No submission</span>`,
-        `<span>Upd: <b>${escapeHtml(slot.updated_short)}</b></span>`,
+        `<span>Submitted on: None</span>`,
+        `<span>Updated on: <b>${escapeHtml(slot.updated_short)}</b></span>`,
         `</div>`,
       ].join("");
     }
     const deltaHtml = renderDeltaBadge(slot.delta);
-    const scoreHtml = slot.score_display
-      ? `<div class="hist-score">${escapeHtml(slot.score_display)}</div>`
+    const scoreLine = slot.score_display
+      ? `<span>Score: <b>${escapeHtml(slot.score_display)}</b></span>`
       : "";
     return [
       `<div class="hist-top"><span class="hist-rank">#${escapeHtml(slot.rank)}</span>${deltaHtml}</div>`,
-      scoreHtml,
       `<div class="hist-meta">`,
-      `<span>Sub: <b>${escapeHtml(slot.submission_display || "—")}</b></span>`,
-      `<span>Upd: <b>${escapeHtml(slot.updated_short)}</b></span>`,
+      scoreLine,
+      `<span>Submitted on: <b>${escapeHtml(slot.submission_display || "—")}</b></span>`,
+      `<span>Updated on: <b>${escapeHtml(slot.updated_short)}</b></span>`,
       `</div>`,
     ].join("");
   }
@@ -112,7 +111,6 @@
   }
 
   function applyHistoryMode(mode) {
-    activeMode = mode;
     if (!latestData) return;
 
     const teamMap = new Map();
@@ -120,28 +118,6 @@
       teamMap.set(t.team_id, t);
     }
 
-    // Update history column headers
-    const headers = Array.from(document.querySelectorAll("th.lb-hist-h"));
-    headers.forEach((th, idx) => {
-      const nameEl = th.querySelector(".lb-hist-name");
-      const metaEl = th.querySelector(".lb-hist-meta");
-      if (!nameEl || !metaEl) return;
-      if (mode === "submissions") {
-        nameEl.textContent = `Prev Sub ${idx + 1}`;
-        metaEl.textContent = "Per-team prior policy";
-      } else {
-        const col = (latestData.history_columns || [])[idx];
-        if (col && col.status === "populated") {
-          nameEl.textContent = col.updated_short;
-          metaEl.textContent = `${col.team_count} ranked`;
-        } else {
-          nameEl.textContent = "Placeholder";
-          metaEl.textContent = "Awaiting update";
-        }
-      }
-    });
-
-    // Update history cells for every team row
     const rows = Array.from(tbody.querySelectorAll("tr[data-team-id]"));
     for (const row of rows) {
       const team = teamMap.get(row.dataset.teamId);
@@ -175,7 +151,6 @@
     });
   });
 
-  // Load JSON viewmodel to enable instant mode switching
   fetch("./data/latest.json")
     .then((r) => (r.ok ? r.json() : null))
     .then((data) => {

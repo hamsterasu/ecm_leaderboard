@@ -179,38 +179,53 @@ class TestTracker(unittest.TestCase):
 
         ecm_b = vm["teams"][0]
         self.assertEqual(len(ecm_b["history_slots"]), 5)
-        # Current: #2 -> #1 => green up 1
+        # Current (2026-12-24): #1 vs prev distinct state #2 (2026-12-20) => green up 1
         self.assertEqual(ecm_b["delta"]["direction"], "up")
         self.assertEqual(ecm_b["delta"]["delta"], 1)
-        # Slot 1 (2026-12-22): #2 -> #2 => same
-        self.assertEqual(ecm_b["history_slots"][0]["delta"]["direction"], "same")
-        # Slot 2 (2026-12-20): #1 -> #2 => red down 1
-        self.assertEqual(ecm_b["history_slots"][1]["delta"]["direction"], "down")
-        self.assertEqual(ecm_b["history_slots"][1]["delta"]["delta"], -1)
-        # Slot 4 (2026-12-10): #2 -> #1 => green up 1
-        self.assertEqual(ecm_b["history_slots"][3]["delta"]["direction"], "up")
-        # Slot 5 (2026-12-05): Unranked (2026-12-01) -> #2 => green NEW!
-        self.assertEqual(ecm_b["history_slots"][4]["delta"]["direction"], "up")
-        self.assertEqual(ecm_b["history_slots"][4]["delta"]["status"], "new")
+        # Slot 1 (2026-12-20, collapsed with unchanged 2026-12-22): #2 vs #1 => red down 1
+        self.assertEqual(ecm_b["history_slots"][0]["updated_date"], "2026-12-20")
+        self.assertEqual(ecm_b["history_slots"][0]["delta"]["direction"], "down")
+        self.assertEqual(ecm_b["history_slots"][0]["delta"]["delta"], -1)
+        # Slot 2 (2026-12-10, collapsed with unchanged 2026-12-15): #1 vs #2 => green up 1
+        self.assertEqual(ecm_b["history_slots"][1]["updated_date"], "2026-12-10")
+        self.assertEqual(ecm_b["history_slots"][1]["delta"]["direction"], "up")
+        # Slot 3 (2026-12-05): Unranked (2026-12-01) -> #2 => green New!
+        self.assertEqual(ecm_b["history_slots"][2]["updated_date"], "2026-12-05")
+        self.assertEqual(ecm_b["history_slots"][2]["delta"]["direction"], "up")
+        self.assertEqual(ecm_b["history_slots"][2]["delta"]["status"], "new")
+        # Slot 4 (2026-12-01): Unranked initial state
+        self.assertEqual(ecm_b["history_slots"][3]["status"], "unranked")
+        # Slot 5: empty placeholder
+        self.assertEqual(ecm_b["history_slots"][4]["status"], "placeholder")
 
         ecm_new = vm["teams"][2]
-        # On 2026-12-20 (slot 2), ECM-NEW was Unranked
-        self.assertEqual(ecm_new["history_slots"][1]["status"], "unranked")
-        # On 2026-12-22 (slot 1), ECM-NEW entered from Unranked -> #3 (green NEW arrow in history!)
-        self.assertEqual(ecm_new["history_slots"][0]["delta"]["direction"], "up")
-        self.assertEqual(ecm_new["history_slots"][0]["delta"]["status"], "new")
+        # ECM-NEW entered on 2026-12-22 at #3 and stayed #3 on 2026-12-24;
+        # its prior state is Unranked (most recent unranked date 2026-12-20)
+        self.assertEqual(ecm_new["history_slots"][0]["status"], "unranked")
+        self.assertEqual(ecm_new["history_slots"][0]["updated_date"], "2026-12-20")
+        self.assertEqual(ecm_new["delta"]["direction"], "up")
+        self.assertEqual(ecm_new["delta"]["status"], "new")
 
-        # Verify rendered HTML and README include arrows, unranked badges, and dates
+        # Verify rendered HTML and README formatting requirements
         html_out = render_html(vm)
         self.assertIn("rk-up", html_out)
         self.assertIn("rk-down", html_out)
         self.assertIn("Unranked", html_out)
         self.assertIn("Rank History 5", html_out)
+        self.assertIn("Submitted on:", html_out)
+        self.assertIn("Updated on:", html_out)
+        self.assertNotIn("(Placeholder)", html_out)
 
         md_out = render_readme(vm)
         self.assertIn("assets/arrow-up.svg", md_out)
         self.assertIn("assets/arrow-down.svg", md_out)
+        self.assertIn("&nbsp;(![", md_out)
         self.assertIn("`Unranked`", md_out)
+        self.assertIn("| Latest Rank | Team | Rank History 1 | Rank History 2 | Rank History 3 | Rank History 4 | Rank History 5 |", md_out)
+        self.assertIn("<sub>Submitted on:", md_out)
+        self.assertNotIn("(Placeholder)", md_out)
+        self.assertNotIn("Quick Setup", md_out)
+        self.assertNotIn("Interactive Web Table", md_out)
 
     def test_snapshot_deduplication_and_intraday_updates(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

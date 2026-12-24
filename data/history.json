@@ -33,7 +33,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-07T11:48+08:00",
         "submission_display": "7 Dec 2026, 11:48",
@@ -69,7 +69,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-06T10:28+08:00",
         "submission_display": "6 Dec 2026, 10:28",
@@ -105,7 +105,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-07",
         "submission_display": "7 Dec 2026",
@@ -141,7 +141,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-07",
         "submission_display": "7 Dec 2026",
@@ -177,7 +177,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-02",
         "submission_display": "2 Dec 2026",
@@ -213,7 +213,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -229,7 +229,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #6 (previously unranked)"
         },
         "submission_datetime": "2026-12-15",
@@ -249,7 +249,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-07T08:28+08:00",
         "submission_display": "7 Dec 2026, 08:28",
@@ -285,7 +285,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -301,7 +301,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #8 (previously unranked)"
         },
         "submission_datetime": "2026-12-14",
@@ -321,7 +321,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -337,7 +337,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #9 (previously unranked)"
         },
         "submission_datetime": "2026-12-03",
@@ -357,7 +357,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-02T04:48+08:00",
         "submission_display": "2 Dec 2026, 04:48",
@@ -393,7 +393,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-03T21:38+08:00",
         "submission_display": "3 Dec 2026, 21:38",
@@ -410,7 +410,7 @@
           "delta": 0,
           "status": "unchanged",
           "label": "0",
-          "tooltip": "No change (remained #11)"
+          "tooltip": "No rank change (remained #11)"
         },
         "submission_datetime": "2026-12-10",
         "submission_display": "10 Dec 2026",
@@ -429,7 +429,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-07T16:32+08:00",
         "submission_display": "7 Dec 2026, 16:32",
@@ -465,7 +465,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -481,7 +481,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #13 (previously unranked)"
         },
         "submission_datetime": "2026-12-12",
@@ -501,7 +501,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -517,7 +517,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #14 (previously unranked)"
         },
         "submission_datetime": "2026-12-15",
@@ -537,7 +537,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -553,7 +553,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #15 (previously unranked)"
         },
         "submission_datetime": "2026-12-09",
@@ -573,7 +573,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-02T11:05+08:00",
         "submission_display": "2 Dec 2026, 11:05",
@@ -609,7 +609,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -625,7 +625,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #17 (previously unranked)"
         },
         "submission_datetime": "2026-12-08",
@@ -645,7 +645,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -661,7 +661,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #18 (previously unranked)"
         },
         "submission_datetime": "2026-12-09",
@@ -681,7 +681,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-07",
         "submission_display": "7 Dec 2026",
@@ -717,7 +717,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -733,7 +733,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #20 (previously unranked)"
         },
         "submission_datetime": "2026-12-12",
@@ -753,7 +753,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -769,7 +769,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #21 (previously unranked)"
         },
         "submission_datetime": "2026-12-14",
@@ -789,7 +789,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -805,7 +805,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #22 (previously unranked)"
         },
         "submission_datetime": "2026-12-10T14:15+08:00",
@@ -825,7 +825,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -841,7 +841,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #23 (previously unranked)"
         },
         "submission_datetime": "2026-12-10",
@@ -861,7 +861,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-03T09:49+08:00",
         "submission_display": "3 Dec 2026, 09:49",
@@ -897,7 +897,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -913,7 +913,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #25 (previously unranked)"
         },
         "submission_datetime": "2026-12-14",
@@ -933,7 +933,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-01T15:52+08:00",
         "submission_display": "1 Dec 2026, 15:52",
@@ -969,7 +969,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-08T01:52+08:00",
         "submission_display": "8 Dec 2026, 01:52",
@@ -1005,7 +1005,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1021,7 +1021,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #28 (previously unranked)"
         },
         "submission_datetime": "2026-12-12",
@@ -1041,7 +1041,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-05",
         "submission_display": "5 Dec 2026",
@@ -1077,7 +1077,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1093,7 +1093,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #30 (previously unranked)"
         },
         "submission_datetime": "2026-12-16",
@@ -1113,7 +1113,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-11-25T15:43+08:00",
         "submission_display": "25 Nov 2026, 15:43",
@@ -1149,7 +1149,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1165,7 +1165,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #32 (previously unranked)"
         },
         "submission_datetime": "2026-12-09",
@@ -1185,7 +1185,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1201,7 +1201,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #33 (previously unranked)"
         },
         "submission_datetime": "2026-12-11",
@@ -1221,7 +1221,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-09T06:31+08:00",
         "submission_display": "9 Dec 2026, 06:31",
@@ -1257,7 +1257,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1273,7 +1273,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #35 (previously unranked)"
         },
         "submission_datetime": "2026-12-12",
@@ -1293,7 +1293,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-11-30T17:44+08:00",
         "submission_display": "30 Nov 2026, 17:44",
@@ -1329,7 +1329,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-11-23T21:14+08:00",
         "submission_display": "23 Nov 2026, 21:14",
@@ -1365,7 +1365,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1381,7 +1381,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #38 (previously unranked)"
         },
         "submission_datetime": "2026-12-12",
@@ -1401,7 +1401,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1417,7 +1417,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #39 (previously unranked)"
         },
         "submission_datetime": "2026-11-28",
@@ -1437,7 +1437,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1453,7 +1453,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #40 (previously unranked)"
         },
         "submission_datetime": "2026-12-06",
@@ -1473,7 +1473,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-11-18T06:34+08:00",
         "submission_display": "18 Nov 2026, 06:34",
@@ -1509,7 +1509,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1525,7 +1525,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #42 (previously unranked)"
         },
         "submission_datetime": "2026-12-10",
@@ -1545,7 +1545,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-01",
         "submission_display": "1 Dec 2026",
@@ -1581,7 +1581,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1597,7 +1597,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #44 (previously unranked)"
         },
         "submission_datetime": "2026-12-11",
@@ -1617,7 +1617,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-07T21:02+08:00",
         "submission_display": "7 Dec 2026, 21:02",
@@ -1653,7 +1653,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-12-07T14:47+08:00",
         "submission_display": "7 Dec 2026, 14:47",
@@ -1689,7 +1689,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1705,7 +1705,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #47 (previously unranked)"
         },
         "submission_datetime": "2026-12-08",
@@ -1725,7 +1725,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-11-21T22:47+08:00",
         "submission_display": "21 Nov 2026, 22:47",
@@ -1761,7 +1761,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1777,7 +1777,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #49 (previously unranked)"
         },
         "submission_datetime": "2026-12-18",
@@ -1797,7 +1797,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-11-30T03:01+08:00",
         "submission_display": "30 Nov 2026, 03:01",
@@ -1833,7 +1833,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1849,7 +1849,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #50 (previously unranked)"
         },
         "submission_datetime": "2026-12-09",
@@ -1869,7 +1869,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1885,7 +1885,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #52 (previously unranked)"
         },
         "submission_datetime": "2026-12-08T12:16+08:00",
@@ -1905,7 +1905,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": "2026-10-30",
         "submission_display": "30 Oct 2026",
@@ -1941,7 +1941,7 @@
           "delta": null,
           "status": "initial",
           "label": "",
-          "tooltip": "Earliest recorded snapshot"
+          "tooltip": "Earliest recorded state"
         },
         "submission_datetime": null,
         "submission_display": null,
@@ -1957,7 +1957,7 @@
           "direction": "up",
           "delta": null,
           "status": "new",
-          "label": "NEW",
+          "label": "New",
           "tooltip": "Newly ranked at #54 (previously unranked)"
         },
         "submission_datetime": "2026-12-13",
