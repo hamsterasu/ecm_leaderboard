@@ -1,6 +1,6 @@
 {
   "source_url": "https://nrp.gov.sg/SGEAIchallenge/leaderboard/",
-  "snapshot_count": 3,
+  "snapshot_count": 4,
   "snapshots": [
     {
       "snapshot_id": "2026-12-14",
@@ -28,9 +28,314 @@
       "source": "live",
       "source_note": null,
       "team_count": 58
+    },
+    {
+      "snapshot_id": "2026-12-26",
+      "updated_date": "2026-12-26",
+      "updated_display": "26 December 2026",
+      "captured_at": "2026-12-26T05:20:34+08:00",
+      "source": "live",
+      "source_note": null,
+      "team_count": 72
     }
   ],
   "teams": {
+    "ECM-450": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 1,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #1 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-18",
+        "submission_display": "18 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      }
+    ],
+    "ECM-314": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": 25,
+        "status": "ranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-11-30T03:01+08:00",
+        "submission_display": "30 Nov 2026, 03:01",
+        "score_display": "6.54%",
+        "points": 17
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": 50,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -25,
+          "status": "declined",
+          "label": "25",
+          "tooltip": "Dropped 25 places vs last update (#25 → #50)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-11-30T03:01+08:00",
+        "submission_display": "30 Nov 2026, 03:01",
+        "score_display": "6.54%",
+        "points": 17
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": 54,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -4,
+          "status": "declined",
+          "label": "4",
+          "tooltip": "Dropped 4 places vs last update (#50 → #54)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-11-30T03:01+08:00",
+        "submission_display": "30 Nov 2026, 03:01",
+        "score_display": "6.54%",
+        "points": 17
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 2,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": 52,
+          "status": "improved",
+          "label": "52",
+          "tooltip": "Improved 52 places vs last update (#54 → #2)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-18",
+        "submission_display": "18 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      }
+    ],
+    "ECM-183": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 3,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #3 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-18",
+        "submission_display": "18 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      }
+    ],
+    "ECM-351": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": 14,
+        "status": "ranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-05",
+        "submission_display": "5 Dec 2026",
+        "score_display": "75.38%",
+        "points": 196
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": 29,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#14 → #29)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-05",
+        "submission_display": "5 Dec 2026",
+        "score_display": "75.38%",
+        "points": 196
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": 31,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -2,
+          "status": "declined",
+          "label": "2",
+          "tooltip": "Dropped 2 places vs last update (#29 → #31)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-05",
+        "submission_display": "5 Dec 2026",
+        "score_display": "75.38%",
+        "points": 196
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 4,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": 27,
+          "status": "improved",
+          "label": "27",
+          "tooltip": "Improved 27 places vs last update (#31 → #4)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-21",
+        "submission_display": "21 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      }
+    ],
     "ECM-301": [
       {
         "snapshot_id": "2026-12-14",
@@ -83,6 +388,172 @@
         "is_new_submission": false,
         "submission_datetime": "2026-12-15",
         "submission_display": "15 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 5,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -4,
+          "status": "declined",
+          "label": "4",
+          "tooltip": "Dropped 4 places vs last update (#1 → #5)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-15",
+        "submission_display": "15 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      }
+    ],
+    "ECM-467": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 6,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #6 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-22",
+        "submission_display": "22 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      }
+    ],
+    "ECM-415": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 7,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #7 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-21",
+        "submission_display": "21 Dec 2026",
         "score_display": "100.00%",
         "points": 260
       }
@@ -141,6 +612,24 @@
         "submission_display": "14 Dec 2026",
         "score_display": "100.00%",
         "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 8,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -6,
+          "status": "declined",
+          "label": "6",
+          "tooltip": "Dropped 6 places vs last update (#2 → #8)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-14",
+        "submission_display": "14 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
       }
     ],
     "ECM-180": [
@@ -191,6 +680,24 @@
           "status": "declined",
           "label": "1",
           "tooltip": "Dropped 1 place vs last update (#2 → #3)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-06T10:28+08:00",
+        "submission_display": "6 Dec 2026, 10:28",
+        "score_display": "100.00%",
+        "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 9,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -6,
+          "status": "declined",
+          "label": "6",
+          "tooltip": "Dropped 6 places vs last update (#3 → #9)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-06T10:28+08:00",
@@ -253,6 +760,24 @@
         "submission_display": "7 Dec 2026",
         "score_display": "100.00%",
         "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 10,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -6,
+          "status": "declined",
+          "label": "6",
+          "tooltip": "Dropped 6 places vs last update (#4 → #10)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-07",
+        "submission_display": "7 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
       }
     ],
     "ECM-060": [
@@ -303,6 +828,24 @@
           "status": "declined",
           "label": "1",
           "tooltip": "Dropped 1 place vs last update (#4 → #5)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-07",
+        "submission_display": "7 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 11,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -6,
+          "status": "declined",
+          "label": "6",
+          "tooltip": "Dropped 6 places vs last update (#5 → #11)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-07",
@@ -365,6 +908,24 @@
         "submission_display": "2 Dec 2026",
         "score_display": "100.00%",
         "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 12,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -6,
+          "status": "declined",
+          "label": "6",
+          "tooltip": "Dropped 6 places vs last update (#6 → #12)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-02",
+        "submission_display": "2 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
       }
     ],
     "ECM-394": [
@@ -415,6 +976,24 @@
           "status": "declined",
           "label": "1",
           "tooltip": "Dropped 1 place vs last update (#6 → #7)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-15",
+        "submission_display": "15 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 13,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -6,
+          "status": "declined",
+          "label": "6",
+          "tooltip": "Dropped 6 places vs last update (#7 → #13)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-15",
@@ -477,6 +1056,24 @@
         "submission_display": "7 Dec 2026, 08:28",
         "score_display": "100.00%",
         "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 14,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -6,
+          "status": "declined",
+          "label": "6",
+          "tooltip": "Dropped 6 places vs last update (#8 → #14)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-07T08:28+08:00",
+        "submission_display": "7 Dec 2026, 08:28",
+        "score_display": "100.00%",
+        "points": 260
       }
     ],
     "ECM-011": [
@@ -527,6 +1124,24 @@
           "status": "declined",
           "label": "1",
           "tooltip": "Dropped 1 place vs last update (#8 → #9)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-14",
+        "submission_display": "14 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 15,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -6,
+          "status": "declined",
+          "label": "6",
+          "tooltip": "Dropped 6 places vs last update (#9 → #15)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-14",
@@ -589,6 +1204,24 @@
         "submission_display": "15 Dec 2026",
         "score_display": "100.00%",
         "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 16,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -6,
+          "status": "declined",
+          "label": "6",
+          "tooltip": "Dropped 6 places vs last update (#10 → #16)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-15",
+        "submission_display": "15 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
       }
     ],
     "ECM-309": [
@@ -645,6 +1278,320 @@
         "submission_display": "3 Dec 2026",
         "score_display": "100.00%",
         "points": 260
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 17,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -6,
+          "status": "declined",
+          "label": "6",
+          "tooltip": "Dropped 6 places vs last update (#11 → #17)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-03",
+        "submission_display": "3 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      }
+    ],
+    "ECM-412": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": 25,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #25 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-14",
+        "submission_display": "14 Dec 2026",
+        "score_display": "83.46%",
+        "points": 217
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": 26,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -1,
+          "status": "declined",
+          "label": "1",
+          "tooltip": "Dropped 1 place vs last update (#25 → #26)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-14",
+        "submission_display": "14 Dec 2026",
+        "score_display": "83.46%",
+        "points": 217
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 18,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": 8,
+          "status": "improved",
+          "label": "8",
+          "tooltip": "Improved 8 places vs last update (#26 → #18)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-15",
+        "submission_display": "15 Dec 2026",
+        "score_display": "100.00%",
+        "points": 260
+      }
+    ],
+    "ECM-448": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 19,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #19 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-15",
+        "submission_display": "15 Dec 2026",
+        "score_display": "98.46%",
+        "points": 256
+      }
+    ],
+    "ECM-401": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 20,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #20 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-18",
+        "submission_display": "18 Dec 2026",
+        "score_display": "98.46%",
+        "points": 256
+      }
+    ],
+    "ECM-438": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 21,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #21 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-19",
+        "submission_display": "19 Dec 2026",
+        "score_display": "98.46%",
+        "points": 256
       }
     ],
     "ECM-276": [
@@ -695,6 +1642,24 @@
           "status": "declined",
           "label": "2",
           "tooltip": "Dropped 2 places vs last update (#10 → #12)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-12",
+        "submission_display": "12 Dec 2026",
+        "score_display": "98.46%",
+        "points": 256
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 22,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -10,
+          "status": "declined",
+          "label": "10",
+          "tooltip": "Dropped 10 places vs last update (#12 → #22)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-12",
@@ -757,14 +1722,32 @@
         "submission_display": "10 Dec 2026",
         "score_display": "98.46%",
         "points": 256
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 23,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -10,
+          "status": "declined",
+          "label": "10",
+          "tooltip": "Dropped 10 places vs last update (#13 → #23)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-10",
+        "submission_display": "10 Dec 2026",
+        "score_display": "98.46%",
+        "points": 256
       }
     ],
-    "ECM-194": [
+    "ECM-283": [
       {
         "snapshot_id": "2026-12-14",
         "updated_date": "2026-12-14",
-        "rank": 7,
-        "status": "ranked",
+        "rank": null,
+        "status": "unranked",
         "delta": {
           "direction": "none",
           "delta": null,
@@ -772,47 +1755,139 @@
           "label": "",
           "tooltip": "Earliest recorded snapshot"
         },
-        "is_new_submission": true,
-        "submission_datetime": "2026-12-07T16:32+08:00",
-        "submission_display": "7 Dec 2026, 16:32",
-        "score_display": "98.46%",
-        "points": 256
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
       },
       {
         "snapshot_id": "2026-12-24",
         "updated_date": "2026-12-24",
-        "rank": 12,
-        "status": "ranked",
+        "rank": null,
+        "status": "unranked",
         "delta": {
-          "direction": "down",
-          "delta": -5,
-          "status": "declined",
-          "label": "5",
-          "tooltip": "Dropped 5 places vs last update (#7 → #12)"
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
         },
         "is_new_submission": false,
-        "submission_datetime": "2026-12-07T16:32+08:00",
-        "submission_display": "7 Dec 2026, 16:32",
-        "score_display": "98.46%",
-        "points": 256
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
       },
       {
         "snapshot_id": "2026-12-25",
         "updated_date": "2026-12-25",
-        "rank": 14,
-        "status": "ranked",
+        "rank": null,
+        "status": "unranked",
         "delta": {
-          "direction": "down",
-          "delta": -2,
-          "status": "declined",
-          "label": "2",
-          "tooltip": "Dropped 2 places vs last update (#12 → #14)"
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
         },
         "is_new_submission": false,
-        "submission_datetime": "2026-12-07T16:32+08:00",
-        "submission_display": "7 Dec 2026, 16:32",
-        "score_display": "98.46%",
-        "points": 256
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 24,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #24 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-23",
+        "submission_display": "23 Dec 2026",
+        "score_display": "98.08%",
+        "points": 255
+      }
+    ],
+    "ECM-023": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 25,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #25 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-15",
+        "submission_display": "15 Dec 2026",
+        "score_display": "98.08%",
+        "points": 255
       }
     ],
     "ECM-396": [
@@ -869,6 +1944,98 @@
         "submission_display": "12 Dec 2026",
         "score_display": "98.08%",
         "points": 255
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 26,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -11,
+          "status": "declined",
+          "label": "11",
+          "tooltip": "Dropped 11 places vs last update (#15 → #26)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-12",
+        "submission_display": "12 Dec 2026",
+        "score_display": "98.08%",
+        "points": 255
+      }
+    ],
+    "ECM-340": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 27,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #27 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-21",
+        "submission_display": "21 Dec 2026",
+        "score_display": "97.69%",
+        "points": 254
       }
     ],
     "ECM-333": [
@@ -919,6 +2086,24 @@
           "status": "declined",
           "label": "2",
           "tooltip": "Dropped 2 places vs last update (#14 → #16)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-15",
+        "submission_display": "15 Dec 2026",
+        "score_display": "97.69%",
+        "points": 254
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 28,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -12,
+          "status": "declined",
+          "label": "12",
+          "tooltip": "Dropped 12 places vs last update (#16 → #28)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-15",
@@ -981,6 +2166,98 @@
         "submission_display": "13 Dec 2026",
         "score_display": "96.92%",
         "points": 252
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 29,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -12,
+          "status": "declined",
+          "label": "12",
+          "tooltip": "Dropped 12 places vs last update (#17 → #29)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-13",
+        "submission_display": "13 Dec 2026",
+        "score_display": "96.92%",
+        "points": 252
+      }
+    ],
+    "ECM-323": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 30,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #30 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-19",
+        "submission_display": "19 Dec 2026",
+        "score_display": "96.54%",
+        "points": 251
       }
     ],
     "ECM-361": [
@@ -1037,6 +2314,246 @@
         "submission_display": "9 Dec 2026",
         "score_display": "96.15%",
         "points": 250
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 31,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -13,
+          "status": "declined",
+          "label": "13",
+          "tooltip": "Dropped 13 places vs last update (#18 → #31)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-09",
+        "submission_display": "9 Dec 2026",
+        "score_display": "96.15%",
+        "points": 250
+      }
+    ],
+    "ECM-349": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 32,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #32 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-17",
+        "submission_display": "17 Dec 2026",
+        "score_display": "94.62%",
+        "points": 246
+      }
+    ],
+    "ECM-194": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": 7,
+        "status": "ranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-07T16:32+08:00",
+        "submission_display": "7 Dec 2026, 16:32",
+        "score_display": "98.46%",
+        "points": 256
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": 12,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -5,
+          "status": "declined",
+          "label": "5",
+          "tooltip": "Dropped 5 places vs last update (#7 → #12)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-07T16:32+08:00",
+        "submission_display": "7 Dec 2026, 16:32",
+        "score_display": "98.46%",
+        "points": 256
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": 14,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -2,
+          "status": "declined",
+          "label": "2",
+          "tooltip": "Dropped 2 places vs last update (#12 → #14)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-07T16:32+08:00",
+        "submission_display": "7 Dec 2026, 16:32",
+        "score_display": "98.46%",
+        "points": 256
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 33,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -19,
+          "status": "declined",
+          "label": "19",
+          "tooltip": "Dropped 19 places vs last update (#14 → #33)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-16",
+        "submission_display": "16 Dec 2026",
+        "score_display": "93.85%",
+        "points": 244
+      }
+    ],
+    "ECM-214": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": 16,
+        "status": "ranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-09T06:31+08:00",
+        "submission_display": "9 Dec 2026, 06:31",
+        "score_display": "69.62%",
+        "points": 181
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": 34,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -18,
+          "status": "declined",
+          "label": "18",
+          "tooltip": "Dropped 18 places vs last update (#16 → #34)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-09T06:31+08:00",
+        "submission_display": "9 Dec 2026, 06:31",
+        "score_display": "69.62%",
+        "points": 181
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": 36,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -2,
+          "status": "declined",
+          "label": "2",
+          "tooltip": "Dropped 2 places vs last update (#34 → #36)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-09T06:31+08:00",
+        "submission_display": "9 Dec 2026, 06:31",
+        "score_display": "69.62%",
+        "points": 181
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 34,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": 2,
+          "status": "improved",
+          "label": "2",
+          "tooltip": "Improved 2 places vs last update (#36 → #34)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-17",
+        "submission_display": "17 Dec 2026",
+        "score_display": "92.31%",
+        "points": 240
       }
     ],
     "ECM-368": [
@@ -1087,6 +2604,24 @@
           "status": "declined",
           "label": "2",
           "tooltip": "Dropped 2 places vs last update (#17 → #19)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-08",
+        "submission_display": "8 Dec 2026",
+        "score_display": "91.54%",
+        "points": 238
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 35,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -16,
+          "status": "declined",
+          "label": "16",
+          "tooltip": "Dropped 16 places vs last update (#19 → #35)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-08",
@@ -1149,6 +2684,24 @@
         "submission_display": "9 Dec 2026",
         "score_display": "89.62%",
         "points": 233
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 36,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -16,
+          "status": "declined",
+          "label": "16",
+          "tooltip": "Dropped 16 places vs last update (#20 → #36)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-09",
+        "submission_display": "9 Dec 2026",
+        "score_display": "89.62%",
+        "points": 233
       }
     ],
     "ECM-152": [
@@ -1199,6 +2752,24 @@
           "status": "declined",
           "label": "2",
           "tooltip": "Dropped 2 places vs last update (#19 → #21)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-16",
+        "submission_display": "16 Dec 2026",
+        "score_display": "89.62%",
+        "points": 233
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 37,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -16,
+          "status": "declined",
+          "label": "16",
+          "tooltip": "Dropped 16 places vs last update (#21 → #37)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-16",
@@ -1261,6 +2832,24 @@
         "submission_display": "12 Dec 2026",
         "score_display": "89.23%",
         "points": 232
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 38,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -16,
+          "status": "declined",
+          "label": "16",
+          "tooltip": "Dropped 16 places vs last update (#22 → #38)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-12",
+        "submission_display": "12 Dec 2026",
+        "score_display": "89.23%",
+        "points": 232
       }
     ],
     "ECM-324": [
@@ -1311,6 +2900,24 @@
           "status": "declined",
           "label": "2",
           "tooltip": "Dropped 2 places vs last update (#21 → #23)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-14",
+        "submission_display": "14 Dec 2026",
+        "score_display": "88.85%",
+        "points": 231
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 39,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -16,
+          "status": "declined",
+          "label": "16",
+          "tooltip": "Dropped 16 places vs last update (#23 → #39)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-14",
@@ -1373,6 +2980,98 @@
         "submission_display": "10 Dec 2026, 14:15",
         "score_display": "88.46%",
         "points": 230
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 40,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -16,
+          "status": "declined",
+          "label": "16",
+          "tooltip": "Dropped 16 places vs last update (#24 → #40)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-10T14:15+08:00",
+        "submission_display": "10 Dec 2026, 14:15",
+        "score_display": "88.46%",
+        "points": 230
+      }
+    ],
+    "ECM-289": [
+      {
+        "snapshot_id": "2026-12-14",
+        "updated_date": "2026-12-14",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "initial",
+          "label": "",
+          "tooltip": "Earliest recorded snapshot"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-24",
+        "updated_date": "2026-12-24",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-25",
+        "updated_date": "2026-12-25",
+        "rank": null,
+        "status": "unranked",
+        "delta": {
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
+        },
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 41,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #41 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-13",
+        "submission_display": "13 Dec 2026",
+        "score_display": "86.15%",
+        "points": 224
       }
     ],
     "ECM-362": [
@@ -1429,62 +3128,24 @@
         "submission_display": "10 Dec 2026",
         "score_display": "85.38%",
         "points": 222
-      }
-    ],
-    "ECM-412": [
-      {
-        "snapshot_id": "2026-12-14",
-        "updated_date": "2026-12-14",
-        "rank": null,
-        "status": "unranked",
-        "delta": {
-          "direction": "none",
-          "delta": null,
-          "status": "initial",
-          "label": "",
-          "tooltip": "Earliest recorded snapshot"
-        },
-        "is_new_submission": false,
-        "submission_datetime": null,
-        "submission_display": null,
-        "score_display": null,
-        "points": null
       },
       {
-        "snapshot_id": "2026-12-24",
-        "updated_date": "2026-12-24",
-        "rank": 25,
-        "status": "ranked",
-        "delta": {
-          "direction": "up",
-          "delta": null,
-          "status": "new",
-          "label": "New",
-          "tooltip": "Newly ranked at #25 (unranked in last update)"
-        },
-        "is_new_submission": true,
-        "submission_datetime": "2026-12-14",
-        "submission_display": "14 Dec 2026",
-        "score_display": "83.46%",
-        "points": 217
-      },
-      {
-        "snapshot_id": "2026-12-25",
-        "updated_date": "2026-12-25",
-        "rank": 26,
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 42,
         "status": "ranked",
         "delta": {
           "direction": "down",
-          "delta": -1,
+          "delta": -17,
           "status": "declined",
-          "label": "1",
-          "tooltip": "Dropped 1 place vs last update (#25 → #26)"
+          "label": "17",
+          "tooltip": "Dropped 17 places vs last update (#25 → #42)"
         },
         "is_new_submission": false,
-        "submission_datetime": "2026-12-14",
-        "submission_display": "14 Dec 2026",
-        "score_display": "83.46%",
-        "points": 217
+        "submission_datetime": "2026-12-10",
+        "submission_display": "10 Dec 2026",
+        "score_display": "85.38%",
+        "points": 222
       }
     ],
     "ECM-186": [
@@ -1541,62 +3202,24 @@
         "submission_display": "12 Dec 2026",
         "score_display": "82.69%",
         "points": 215
-      }
-    ],
-    "ECM-379": [
-      {
-        "snapshot_id": "2026-12-14",
-        "updated_date": "2026-12-14",
-        "rank": 12,
-        "status": "ranked",
-        "delta": {
-          "direction": "none",
-          "delta": null,
-          "status": "initial",
-          "label": "",
-          "tooltip": "Earliest recorded snapshot"
-        },
-        "is_new_submission": true,
-        "submission_datetime": "2026-12-08T01:52+08:00",
-        "submission_display": "8 Dec 2026, 01:52",
-        "score_display": "81.92%",
-        "points": 213
       },
       {
-        "snapshot_id": "2026-12-24",
-        "updated_date": "2026-12-24",
-        "rank": 27,
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 43,
         "status": "ranked",
         "delta": {
           "direction": "down",
-          "delta": -15,
+          "delta": -16,
           "status": "declined",
-          "label": "15",
-          "tooltip": "Dropped 15 places vs last update (#12 → #27)"
+          "label": "16",
+          "tooltip": "Dropped 16 places vs last update (#27 → #43)"
         },
         "is_new_submission": false,
-        "submission_datetime": "2026-12-08T01:52+08:00",
-        "submission_display": "8 Dec 2026, 01:52",
-        "score_display": "81.92%",
-        "points": 213
-      },
-      {
-        "snapshot_id": "2026-12-25",
-        "updated_date": "2026-12-25",
-        "rank": 28,
-        "status": "ranked",
-        "delta": {
-          "direction": "down",
-          "delta": -1,
-          "status": "declined",
-          "label": "1",
-          "tooltip": "Dropped 1 place vs last update (#27 → #28)"
-        },
-        "is_new_submission": false,
-        "submission_datetime": "2026-12-08T01:52+08:00",
-        "submission_display": "8 Dec 2026, 01:52",
-        "score_display": "81.92%",
-        "points": 213
+        "submission_datetime": "2026-12-12",
+        "submission_display": "12 Dec 2026",
+        "score_display": "82.69%",
+        "points": 215
       }
     ],
     "ECM-425": [
@@ -1647,6 +3270,24 @@
           "status": "declined",
           "label": "1",
           "tooltip": "Dropped 1 place vs last update (#28 → #29)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-12",
+        "submission_display": "12 Dec 2026",
+        "score_display": "81.92%",
+        "points": 213
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 44,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#29 → #44)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-12",
@@ -1709,13 +3350,31 @@
         "submission_display": "14 Dec 2026",
         "score_display": "80.77%",
         "points": 210
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 45,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#30 → #45)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-14",
+        "submission_display": "14 Dec 2026",
+        "score_display": "80.77%",
+        "points": 210
       }
     ],
-    "ECM-351": [
+    "ECM-379": [
       {
         "snapshot_id": "2026-12-14",
         "updated_date": "2026-12-14",
-        "rank": 14,
+        "rank": 12,
         "status": "ranked",
         "delta": {
           "direction": "none",
@@ -1725,46 +3384,64 @@
           "tooltip": "Earliest recorded snapshot"
         },
         "is_new_submission": true,
-        "submission_datetime": "2026-12-05",
-        "submission_display": "5 Dec 2026",
-        "score_display": "75.38%",
-        "points": 196
+        "submission_datetime": "2026-12-08T01:52+08:00",
+        "submission_display": "8 Dec 2026, 01:52",
+        "score_display": "81.92%",
+        "points": 213
       },
       {
         "snapshot_id": "2026-12-24",
         "updated_date": "2026-12-24",
-        "rank": 29,
+        "rank": 27,
         "status": "ranked",
         "delta": {
           "direction": "down",
           "delta": -15,
           "status": "declined",
           "label": "15",
-          "tooltip": "Dropped 15 places vs last update (#14 → #29)"
+          "tooltip": "Dropped 15 places vs last update (#12 → #27)"
         },
         "is_new_submission": false,
-        "submission_datetime": "2026-12-05",
-        "submission_display": "5 Dec 2026",
-        "score_display": "75.38%",
-        "points": 196
+        "submission_datetime": "2026-12-08T01:52+08:00",
+        "submission_display": "8 Dec 2026, 01:52",
+        "score_display": "81.92%",
+        "points": 213
       },
       {
         "snapshot_id": "2026-12-25",
         "updated_date": "2026-12-25",
-        "rank": 31,
+        "rank": 28,
         "status": "ranked",
         "delta": {
           "direction": "down",
-          "delta": -2,
+          "delta": -1,
           "status": "declined",
-          "label": "2",
-          "tooltip": "Dropped 2 places vs last update (#29 → #31)"
+          "label": "1",
+          "tooltip": "Dropped 1 place vs last update (#27 → #28)"
         },
         "is_new_submission": false,
-        "submission_datetime": "2026-12-05",
-        "submission_display": "5 Dec 2026",
-        "score_display": "75.38%",
-        "points": 196
+        "submission_datetime": "2026-12-08T01:52+08:00",
+        "submission_display": "8 Dec 2026, 01:52",
+        "score_display": "81.92%",
+        "points": 213
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 46,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -18,
+          "status": "declined",
+          "label": "18",
+          "tooltip": "Dropped 18 places vs last update (#28 → #46)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-15",
+        "submission_display": "15 Dec 2026",
+        "score_display": "79.62%",
+        "points": 207
       }
     ],
     "ECM-154": [
@@ -1815,6 +3492,24 @@
           "status": "declined",
           "label": "2",
           "tooltip": "Dropped 2 places vs last update (#30 → #32)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-16",
+        "submission_display": "16 Dec 2026",
+        "score_display": "72.69%",
+        "points": 189
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 47,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#32 → #47)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-16",
@@ -1877,6 +3572,24 @@
         "submission_display": "25 Nov 2026, 15:43",
         "score_display": "72.31%",
         "points": 188
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 48,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#33 → #48)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-11-25T15:43+08:00",
+        "submission_display": "25 Nov 2026, 15:43",
+        "score_display": "72.31%",
+        "points": 188
       }
     ],
     "ECM-223": [
@@ -1927,6 +3640,24 @@
           "status": "declined",
           "label": "2",
           "tooltip": "Dropped 2 places vs last update (#32 → #34)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-09",
+        "submission_display": "9 Dec 2026",
+        "score_display": "70.00%",
+        "points": 182
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 49,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#34 → #49)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-09",
@@ -1989,14 +3720,32 @@
         "submission_display": "11 Dec 2026",
         "score_display": "70.00%",
         "points": 182
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 50,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#35 → #50)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-11",
+        "submission_display": "11 Dec 2026",
+        "score_display": "70.00%",
+        "points": 182
       }
     ],
-    "ECM-214": [
+    "ECM-409": [
       {
         "snapshot_id": "2026-12-14",
         "updated_date": "2026-12-14",
-        "rank": 16,
-        "status": "ranked",
+        "rank": null,
+        "status": "unranked",
         "delta": {
           "direction": "none",
           "delta": null,
@@ -2004,47 +3753,65 @@
           "label": "",
           "tooltip": "Earliest recorded snapshot"
         },
-        "is_new_submission": true,
-        "submission_datetime": "2026-12-09T06:31+08:00",
-        "submission_display": "9 Dec 2026, 06:31",
-        "score_display": "69.62%",
-        "points": 181
+        "is_new_submission": false,
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
       },
       {
         "snapshot_id": "2026-12-24",
         "updated_date": "2026-12-24",
-        "rank": 34,
-        "status": "ranked",
+        "rank": null,
+        "status": "unranked",
         "delta": {
-          "direction": "down",
-          "delta": -18,
-          "status": "declined",
-          "label": "18",
-          "tooltip": "Dropped 18 places vs last update (#16 → #34)"
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
         },
         "is_new_submission": false,
-        "submission_datetime": "2026-12-09T06:31+08:00",
-        "submission_display": "9 Dec 2026, 06:31",
-        "score_display": "69.62%",
-        "points": 181
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
       },
       {
         "snapshot_id": "2026-12-25",
         "updated_date": "2026-12-25",
-        "rank": 36,
-        "status": "ranked",
+        "rank": null,
+        "status": "unranked",
         "delta": {
-          "direction": "down",
-          "delta": -2,
-          "status": "declined",
-          "label": "2",
-          "tooltip": "Dropped 2 places vs last update (#34 → #36)"
+          "direction": "none",
+          "delta": null,
+          "status": "unranked",
+          "label": "",
+          "tooltip": "Unranked in both updates"
         },
         "is_new_submission": false,
-        "submission_datetime": "2026-12-09T06:31+08:00",
-        "submission_display": "9 Dec 2026, 06:31",
-        "score_display": "69.62%",
-        "points": 181
+        "submission_datetime": null,
+        "submission_display": null,
+        "score_display": null,
+        "points": null
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 51,
+        "status": "ranked",
+        "delta": {
+          "direction": "up",
+          "delta": null,
+          "status": "new",
+          "label": "New",
+          "tooltip": "Newly ranked at #51 (unranked in last update)"
+        },
+        "is_new_submission": true,
+        "submission_datetime": "2026-12-21",
+        "submission_display": "21 Dec 2026",
+        "score_display": "60.77%",
+        "points": 158
       }
     ],
     "ECM-404": [
@@ -2095,6 +3862,24 @@
           "status": "declined",
           "label": "2",
           "tooltip": "Dropped 2 places vs last update (#35 → #37)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-12",
+        "submission_display": "12 Dec 2026",
+        "score_display": "60.00%",
+        "points": 156
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 52,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#37 → #52)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-12",
@@ -2157,6 +3942,24 @@
         "submission_display": "30 Nov 2026, 17:44",
         "score_display": "59.62%",
         "points": 155
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 53,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#38 → #53)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-11-30T17:44+08:00",
+        "submission_display": "30 Nov 2026, 17:44",
+        "score_display": "59.62%",
+        "points": 155
       }
     ],
     "ECM-022": [
@@ -2207,6 +4010,24 @@
           "status": "declined",
           "label": "2",
           "tooltip": "Dropped 2 places vs last update (#37 → #39)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-10",
+        "submission_display": "10 Dec 2026",
+        "score_display": "55.77%",
+        "points": 145
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 54,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#39 → #54)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-10",
@@ -2269,6 +4090,24 @@
         "submission_display": "13 Dec 2026",
         "score_display": "55.00%",
         "points": 143
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 55,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#40 → #55)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-13",
+        "submission_display": "13 Dec 2026",
+        "score_display": "55.00%",
+        "points": 143
       }
     ],
     "ECM-413": [
@@ -2319,6 +4158,24 @@
           "status": "declined",
           "label": "3",
           "tooltip": "Dropped 3 places vs last update (#38 → #41)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-12",
+        "submission_display": "12 Dec 2026",
+        "score_display": "53.08%",
+        "points": 138
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 56,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#41 → #56)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-12",
@@ -2381,6 +4238,24 @@
         "submission_display": "28 Nov 2026",
         "score_display": "48.08%",
         "points": 125
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 57,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#42 → #57)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-11-28",
+        "submission_display": "28 Nov 2026",
+        "score_display": "48.08%",
+        "points": 125
       }
     ],
     "ECM-141": [
@@ -2431,6 +4306,24 @@
           "status": "declined",
           "label": "3",
           "tooltip": "Dropped 3 places vs last update (#40 → #43)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-06",
+        "submission_display": "6 Dec 2026",
+        "score_display": "41.92%",
+        "points": 109
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 58,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#43 → #58)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-06",
@@ -2493,6 +4386,24 @@
         "submission_display": "14 Dec 2026",
         "score_display": "40.77%",
         "points": 106
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 59,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#44 → #59)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-14",
+        "submission_display": "14 Dec 2026",
+        "score_display": "40.77%",
+        "points": 106
       }
     ],
     "ECM-074": [
@@ -2543,6 +4454,24 @@
           "status": "declined",
           "label": "4",
           "tooltip": "Dropped 4 places vs last update (#41 → #45)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-11-18T06:34+08:00",
+        "submission_display": "18 Nov 2026, 06:34",
+        "score_display": "37.69%",
+        "points": 98
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 60,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#45 → #60)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-11-18T06:34+08:00",
@@ -2605,6 +4534,24 @@
         "submission_display": "10 Dec 2026",
         "score_display": "36.92%",
         "points": 96
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 61,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#46 → #61)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-10",
+        "submission_display": "10 Dec 2026",
+        "score_display": "36.92%",
+        "points": 96
       }
     ],
     "ECM-226": [
@@ -2655,6 +4602,24 @@
           "status": "declined",
           "label": "4",
           "tooltip": "Dropped 4 places vs last update (#43 → #47)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-01",
+        "submission_display": "1 Dec 2026",
+        "score_display": "35.77%",
+        "points": 93
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 62,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#47 → #62)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-01",
@@ -2717,6 +4682,24 @@
         "submission_display": "11 Dec 2026",
         "score_display": "31.54%",
         "points": 82
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 63,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#48 → #63)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-11",
+        "submission_display": "11 Dec 2026",
+        "score_display": "31.54%",
+        "points": 82
       }
     ],
     "ECM-384": [
@@ -2767,6 +4750,24 @@
           "status": "declined",
           "label": "4",
           "tooltip": "Dropped 4 places vs last update (#45 → #49)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-07T21:02+08:00",
+        "submission_display": "7 Dec 2026, 21:02",
+        "score_display": "14.62%",
+        "points": 38
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 64,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#49 → #64)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-07T21:02+08:00",
@@ -2829,6 +4830,24 @@
         "submission_display": "12 Dec 2026",
         "score_display": "13.85%",
         "points": 36
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 65,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#50 → #65)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-12",
+        "submission_display": "12 Dec 2026",
+        "score_display": "13.85%",
+        "points": 36
       }
     ],
     "ECM-057": [
@@ -2879,6 +4898,24 @@
           "status": "declined",
           "label": "4",
           "tooltip": "Dropped 4 places vs last update (#47 → #51)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-08",
+        "submission_display": "8 Dec 2026",
+        "score_display": "11.54%",
+        "points": 30
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 66,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#51 → #66)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-08",
@@ -2941,6 +4978,24 @@
         "submission_display": "21 Nov 2026, 22:47",
         "score_display": "9.62%",
         "points": 25
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 67,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#52 → #67)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-11-21T22:47+08:00",
+        "submission_display": "21 Nov 2026, 22:47",
+        "score_display": "9.62%",
+        "points": 25
       }
     ],
     "ECM-037": [
@@ -2997,62 +5052,24 @@
         "submission_display": "18 Dec 2026",
         "score_display": "8.08%",
         "points": 21
-      }
-    ],
-    "ECM-314": [
-      {
-        "snapshot_id": "2026-12-14",
-        "updated_date": "2026-12-14",
-        "rank": 25,
-        "status": "ranked",
-        "delta": {
-          "direction": "none",
-          "delta": null,
-          "status": "initial",
-          "label": "",
-          "tooltip": "Earliest recorded snapshot"
-        },
-        "is_new_submission": true,
-        "submission_datetime": "2026-11-30T03:01+08:00",
-        "submission_display": "30 Nov 2026, 03:01",
-        "score_display": "6.54%",
-        "points": 17
       },
       {
-        "snapshot_id": "2026-12-24",
-        "updated_date": "2026-12-24",
-        "rank": 50,
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 68,
         "status": "ranked",
         "delta": {
           "direction": "down",
-          "delta": -25,
+          "delta": -15,
           "status": "declined",
-          "label": "25",
-          "tooltip": "Dropped 25 places vs last update (#25 → #50)"
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#53 → #68)"
         },
         "is_new_submission": false,
-        "submission_datetime": "2026-11-30T03:01+08:00",
-        "submission_display": "30 Nov 2026, 03:01",
-        "score_display": "6.54%",
-        "points": 17
-      },
-      {
-        "snapshot_id": "2026-12-25",
-        "updated_date": "2026-12-25",
-        "rank": 54,
-        "status": "ranked",
-        "delta": {
-          "direction": "down",
-          "delta": -4,
-          "status": "declined",
-          "label": "4",
-          "tooltip": "Dropped 4 places vs last update (#50 → #54)"
-        },
-        "is_new_submission": false,
-        "submission_datetime": "2026-11-30T03:01+08:00",
-        "submission_display": "30 Nov 2026, 03:01",
-        "score_display": "6.54%",
-        "points": 17
+        "submission_datetime": "2026-12-18",
+        "submission_display": "18 Dec 2026",
+        "score_display": "8.08%",
+        "points": 21
       }
     ],
     "ECM-200": [
@@ -3103,6 +5120,24 @@
           "status": "declined",
           "label": "4",
           "tooltip": "Dropped 4 places vs last update (#50 → #54)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-09",
+        "submission_display": "9 Dec 2026",
+        "score_display": "6.54%",
+        "points": 17
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 69,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -15,
+          "status": "declined",
+          "label": "15",
+          "tooltip": "Dropped 15 places vs last update (#54 → #69)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-09",
@@ -3165,6 +5200,24 @@
         "submission_display": "8 Dec 2026, 12:16",
         "score_display": "3.46%",
         "points": 9
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 70,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -14,
+          "status": "declined",
+          "label": "14",
+          "tooltip": "Dropped 14 places vs last update (#56 → #70)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-08T12:16+08:00",
+        "submission_display": "8 Dec 2026, 12:16",
+        "score_display": "3.46%",
+        "points": 9
       }
     ],
     "ECM-047": [
@@ -3221,6 +5274,24 @@
         "submission_display": "30 Oct 2026",
         "score_display": "0.77%",
         "points": 2
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 71,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -14,
+          "status": "declined",
+          "label": "14",
+          "tooltip": "Dropped 14 places vs last update (#57 → #71)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-10-30",
+        "submission_display": "30 Oct 2026",
+        "score_display": "0.77%",
+        "points": 2
       }
     ],
     "ECM-327": [
@@ -3271,6 +5342,24 @@
           "status": "declined",
           "label": "4",
           "tooltip": "Dropped 4 places vs last update (#54 → #58)"
+        },
+        "is_new_submission": false,
+        "submission_datetime": "2026-12-13",
+        "submission_display": "13 Dec 2026",
+        "score_display": "0.00%",
+        "points": 0
+      },
+      {
+        "snapshot_id": "2026-12-26",
+        "updated_date": "2026-12-26",
+        "rank": 72,
+        "status": "ranked",
+        "delta": {
+          "direction": "down",
+          "delta": -14,
+          "status": "declined",
+          "label": "14",
+          "tooltip": "Dropped 14 places vs last update (#58 → #72)"
         },
         "is_new_submission": false,
         "submission_datetime": "2026-12-13",
